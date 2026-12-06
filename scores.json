@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-06T12:48:27Z",
+  "ts": "2026-12-06T20:58:47Z",
   "events": [
     {
       "id": "401856478",
@@ -82122,7 +82122,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $51",
-              "numberAvailable": 4149,
+              "numberAvailable": 4016,
               "links": [
                 {
                   "href": "https://www.vividseats.com/jimmy-v-classic-tickets-madison-square-garden-12-8-2026--sports-ncaa-basketball/production/7398885?wsUser=717"
@@ -90351,7 +90351,7 @@
           "id": "401906776",
           "uid": "s:40~l:41~e:401906776~c:401906776",
           "date": "2026-12-06T17:00Z",
-          "attendance": 0,
+          "attendance": 9220,
           "type": {
             "id": "1",
             "abbreviation": "STD"
@@ -90359,7 +90359,7 @@
           "timeValid": true,
           "neutralSite": false,
           "conferenceCompetition": false,
-          "playByPlayAvailable": false,
+          "playByPlayAvailable": true,
           "recent": true,
           "venue": {
             "id": "360",
@@ -90377,6 +90377,7 @@
               "type": "team",
               "order": 0,
               "homeAway": "home",
+              "winner": true,
               "team": {
                 "id": "57",
                 "uid": "s:40~l:41~t:57",
@@ -90477,143 +90478,111 @@
                 "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/57.png",
                 "conferenceId": "23"
               },
-              "score": "0",
-              "curatedRank": {
-                "current": 3
-              },
+              "score": "87",
+              "linescores": [
+                {
+                  "value": 47.0,
+                  "displayValue": "47",
+                  "period": 1
+                },
+                {
+                  "value": 40.0,
+                  "displayValue": "40",
+                  "period": 2
+                }
+              ],
               "statistics": [
                 {
                   "name": "rebounds",
                   "abbreviation": "REB",
-                  "displayValue": "358",
-                  "rankDisplayValue": "Tied-331st"
+                  "displayValue": "42"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
-                  "displayValue": "39.8",
-                  "rankDisplayValue": "Tied-83rd"
+                  "displayValue": "42.0"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "141",
-                  "rankDisplayValue": "Tied-186th"
+                  "displayValue": "16"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
-                  "displayValue": "490",
-                  "rankDisplayValue": "Tied-329th"
+                  "displayValue": "59"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
-                  "displayValue": "241",
-                  "rankDisplayValue": "Tied-253rd"
+                  "displayValue": "34"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
-                  "displayValue": "49.2",
-                  "rankDisplayValue": "46th"
+                  "displayValue": "57.6"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
-                  "displayValue": "71.2",
-                  "rankDisplayValue": "Tied-258th"
+                  "displayValue": "62.5"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
-                  "displayValue": "208",
-                  "rankDisplayValue": "Tied-161st"
+                  "displayValue": "16"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
-                  "displayValue": "148",
-                  "rankDisplayValue": "Tied-164th"
+                  "displayValue": "10"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
-                  "displayValue": "715",
-                  "rankDisplayValue": "Tied-219th"
+                  "displayValue": "87"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "208",
-                  "rankDisplayValue": "Tied-267th"
+                  "displayValue": "25"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
-                  "displayValue": "85",
-                  "rankDisplayValue": "Tied-126th"
+                  "displayValue": "9"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
-                  "displayValue": "79.4",
-                  "rankDisplayValue": "Tied-149th"
+                  "displayValue": "87.0"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "15.7",
-                  "rankDisplayValue": "Tied-140th"
+                  "displayValue": "16.0"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "40.9",
-                  "rankDisplayValue": "30th"
-                }
-              ],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Season",
-                  "type": "total",
-                  "summary": "7-2"
-                },
-                {
-                  "name": "Home",
-                  "abbreviation": "Home",
-                  "type": "home",
-                  "summary": "3-1"
-                },
-                {
-                  "name": "Road",
-                  "abbreviation": "AWAY",
-                  "type": "road",
-                  "summary": "1-0"
-                },
-                {
-                  "name": "vs. Conf.",
-                  "abbreviation": "VS CONF",
-                  "type": "vsconf",
-                  "summary": "0-0"
+                  "displayValue": "36.0"
                 }
               ],
               "leaders": [
                 {
-                  "name": "pointsPerGame",
-                  "displayName": "Points Per Game",
-                  "shortDisplayName": "PPG",
-                  "abbreviation": "PTS",
+                  "name": "points",
+                  "displayName": "Points",
+                  "shortDisplayName": "Pts",
+                  "abbreviation": "Pts",
                   "leaders": [
                     {
-                      "displayValue": "16.1",
-                      "value": 16.11111068725586,
+                      "displayValue": "20",
+                      "value": 20.0,
                       "athlete": {
-                        "id": "5080489",
-                        "fullName": "Thomas Haugh",
-                        "displayName": "Thomas Haugh",
-                        "shortName": "T. Haugh",
+                        "id": "5238200",
+                        "fullName": "Urban Klavzar",
+                        "displayName": "Urban Klavzar",
+                        "shortName": "U. Klavzar",
                         "links": [
                           {
                             "rel": [
@@ -90621,13 +90590,13 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5080489/thomas-haugh"
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5238200/urban-klavzar"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5080489.png",
-                        "jersey": "10",
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5238200.png",
+                        "jersey": "7",
                         "position": {
-                          "abbreviation": "F"
+                          "abbreviation": "G"
                         },
                         "team": {
                           "id": "57"
@@ -90641,14 +90610,14 @@
                   ]
                 },
                 {
-                  "name": "reboundsPerGame",
-                  "displayName": "Rebounds Per Game",
-                  "shortDisplayName": "RPG",
-                  "abbreviation": "REB",
+                  "name": "rebounds",
+                  "displayName": "Rebounds",
+                  "shortDisplayName": "Reb",
+                  "abbreviation": "Reb",
                   "leaders": [
                     {
-                      "displayValue": "9.0",
-                      "value": 9.0,
+                      "displayValue": "13",
+                      "value": 13.0,
                       "athlete": {
                         "id": "5174971",
                         "fullName": "Rueben Chinyelu",
@@ -90681,14 +90650,14 @@
                   ]
                 },
                 {
-                  "name": "assistsPerGame",
-                  "displayName": "Assists Per Game",
-                  "shortDisplayName": "APG",
-                  "abbreviation": "AST",
+                  "name": "assists",
+                  "displayName": "Assists",
+                  "shortDisplayName": "Ast",
+                  "abbreviation": "Ast",
                   "leaders": [
                     {
-                      "displayValue": "4.3",
-                      "value": 4.333333492279053,
+                      "displayValue": "6",
+                      "value": 6.0,
                       "athlete": {
                         "id": "5174657",
                         "fullName": "Alex Condon",
@@ -90719,6 +90688,72 @@
                       }
                     }
                   ]
+                },
+                {
+                  "name": "rating",
+                  "displayName": "Rating",
+                  "shortDisplayName": "RAT",
+                  "abbreviation": "RAT",
+                  "leaders": [
+                    {
+                      "displayValue": "14 PTS, 13 REB",
+                      "value": 34.70000076293945,
+                      "athlete": {
+                        "id": "5174971",
+                        "fullName": "Rueben Chinyelu",
+                        "displayName": "Rueben Chinyelu",
+                        "shortName": "R. Chinyelu",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5174971/rueben-chinyelu"
+                          }
+                        ],
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5174971.png",
+                        "jersey": "9",
+                        "position": {
+                          "abbreviation": "C"
+                        },
+                        "team": {
+                          "id": "57"
+                        },
+                        "active": true
+                      },
+                      "team": {
+                        "id": "57"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "curatedRank": {
+                "current": 3
+              },
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Game",
+                  "type": "total",
+                  "summary": "8-2"
+                },
+                {
+                  "name": "Home",
+                  "type": "home",
+                  "summary": "4-1"
+                },
+                {
+                  "name": "Road",
+                  "type": "road",
+                  "summary": "1-0"
+                },
+                {
+                  "name": "vs. Conf.",
+                  "type": "vsconf",
+                  "summary": "0-0"
                 }
               ]
             },
@@ -90728,6 +90763,7 @@
               "type": "team",
               "order": 1,
               "homeAway": "away",
+              "winner": false,
               "team": {
                 "id": "261",
                 "uid": "s:40~l:41~t:261",
@@ -90828,248 +90864,282 @@
                 "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/261.png",
                 "conferenceId": "1"
               },
-              "score": "0",
-              "curatedRank": {
-                "current": 99
-              },
+              "score": "47",
+              "linescores": [
+                {
+                  "value": 20.0,
+                  "displayValue": "20",
+                  "period": 1
+                },
+                {
+                  "value": 27.0,
+                  "displayValue": "27",
+                  "period": 2
+                }
+              ],
               "statistics": [
                 {
                   "name": "rebounds",
                   "abbreviation": "REB",
-                  "displayValue": "401",
-                  "rankDisplayValue": "Tied-145th"
+                  "displayValue": "28"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
-                  "displayValue": "36.5",
-                  "rankDisplayValue": "Tied-225th"
+                  "displayValue": "28.0"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "139",
-                  "rankDisplayValue": "Tied-196th"
+                  "displayValue": "5"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
-                  "displayValue": "638",
-                  "rankDisplayValue": "Tied-69th"
+                  "displayValue": "59"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
-                  "displayValue": "303",
-                  "rankDisplayValue": "Tied-38th"
+                  "displayValue": "19"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
-                  "displayValue": "47.5",
-                  "rankDisplayValue": "98th"
+                  "displayValue": "32.2"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
-                  "displayValue": "70.2",
-                  "rankDisplayValue": "299th"
+                  "displayValue": "54.5"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
-                  "displayValue": "178",
-                  "rankDisplayValue": "274th"
+                  "displayValue": "11"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
-                  "displayValue": "125",
-                  "rankDisplayValue": "Tied-262nd"
+                  "displayValue": "6"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
-                  "displayValue": "812",
-                  "rankDisplayValue": "Tied-85th"
+                  "displayValue": "47"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "241",
-                  "rankDisplayValue": "Tied-149th"
+                  "displayValue": "25"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
-                  "displayValue": "81",
-                  "rankDisplayValue": "Tied-153rd"
+                  "displayValue": "3"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
-                  "displayValue": "73.8",
-                  "rankDisplayValue": "273rd"
+                  "displayValue": "47.0"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "12.6",
-                  "rankDisplayValue": "Tied-345th"
+                  "displayValue": "5.0"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "33.6",
-                  "rankDisplayValue": "238th"
+                  "displayValue": "12.0"
                 }
               ],
+              "leaders": [
+                {
+                  "name": "points",
+                  "displayName": "Points",
+                  "shortDisplayName": "Pts",
+                  "abbreviation": "Pts",
+                  "leaders": [
+                    {
+                      "displayValue": "11",
+                      "value": 11.0,
+                      "athlete": {
+                        "id": "5313191",
+                        "fullName": "Momo Nkugwa",
+                        "displayName": "Momo Nkugwa",
+                        "shortName": "M. Nkugwa",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5313191/momo-nkugwa"
+                          }
+                        ],
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313191.png",
+                        "jersey": "1",
+                        "position": {
+                          "abbreviation": "G"
+                        },
+                        "team": {
+                          "id": "261"
+                        },
+                        "active": true
+                      },
+                      "team": {
+                        "id": "261"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rebounds",
+                  "displayName": "Rebounds",
+                  "shortDisplayName": "Reb",
+                  "abbreviation": "Reb",
+                  "leaders": [
+                    {
+                      "displayValue": "4",
+                      "value": 4.0,
+                      "athlete": {
+                        "id": "5313191",
+                        "fullName": "Momo Nkugwa",
+                        "displayName": "Momo Nkugwa",
+                        "shortName": "M. Nkugwa",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5313191/momo-nkugwa"
+                          }
+                        ],
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313191.png",
+                        "jersey": "1",
+                        "position": {
+                          "abbreviation": "G"
+                        },
+                        "team": {
+                          "id": "261"
+                        },
+                        "active": true
+                      },
+                      "team": {
+                        "id": "261"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "displayName": "Assists",
+                  "shortDisplayName": "Ast",
+                  "abbreviation": "Ast",
+                  "leaders": [
+                    {
+                      "displayValue": "3",
+                      "value": 3.0,
+                      "athlete": {
+                        "id": "5457872",
+                        "fullName": "Will Davies",
+                        "displayName": "Will Davies",
+                        "shortName": "W. Davies",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5457872/will-davies"
+                          }
+                        ],
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5457872.png",
+                        "jersey": "12",
+                        "position": {
+                          "abbreviation": "G"
+                        },
+                        "team": {
+                          "id": "261"
+                        },
+                        "active": true
+                      },
+                      "team": {
+                        "id": "261"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "displayName": "Rating",
+                  "shortDisplayName": "RAT",
+                  "abbreviation": "RAT",
+                  "leaders": [
+                    {
+                      "displayValue": "11 PTS",
+                      "value": 12.399999618530273,
+                      "athlete": {
+                        "id": "5313191",
+                        "fullName": "Momo Nkugwa",
+                        "displayName": "Momo Nkugwa",
+                        "shortName": "M. Nkugwa",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5313191/momo-nkugwa"
+                          }
+                        ],
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5313191.png",
+                        "jersey": "1",
+                        "position": {
+                          "abbreviation": "G"
+                        },
+                        "team": {
+                          "id": "261"
+                        },
+                        "active": true
+                      },
+                      "team": {
+                        "id": "261"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "curatedRank": {
+                "current": 99
+              },
               "records": [
                 {
                   "name": "overall",
-                  "abbreviation": "Season",
+                  "abbreviation": "Game",
                   "type": "total",
-                  "summary": "3-8"
+                  "summary": "3-9"
                 },
                 {
                   "name": "Home",
-                  "abbreviation": "Home",
                   "type": "home",
                   "summary": "2-2"
                 },
                 {
                   "name": "Road",
-                  "abbreviation": "AWAY",
                   "type": "road",
-                  "summary": "1-4"
+                  "summary": "1-5"
                 },
                 {
                   "name": "vs. Conf.",
-                  "abbreviation": "VS CONF",
                   "type": "vsconf",
                   "summary": "0-0"
-                }
-              ],
-              "leaders": [
-                {
-                  "name": "pointsPerGame",
-                  "displayName": "Points Per Game",
-                  "shortDisplayName": "PPG",
-                  "abbreviation": "PTS",
-                  "leaders": [
-                    {
-                      "displayValue": "16.6",
-                      "value": 16.636363983154297,
-                      "athlete": {
-                        "id": "5457872",
-                        "fullName": "Will Davies",
-                        "displayName": "Will Davies",
-                        "shortName": "W. Davies",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5457872/will-davies"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5457872.png",
-                        "jersey": "12",
-                        "position": {
-                          "abbreviation": "G"
-                        },
-                        "team": {
-                          "id": "261"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "261"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "reboundsPerGame",
-                  "displayName": "Rebounds Per Game",
-                  "shortDisplayName": "RPG",
-                  "abbreviation": "REB",
-                  "leaders": [
-                    {
-                      "displayValue": "6.6",
-                      "value": 6.636363506317139,
-                      "athlete": {
-                        "id": "5176682",
-                        "fullName": "John Broom",
-                        "displayName": "John Broom",
-                        "shortName": "J. Broom",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5176682/john-broom"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176682.png",
-                        "jersey": "5",
-                        "position": {
-                          "abbreviation": "G"
-                        },
-                        "team": {
-                          "id": "261"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "261"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "assistsPerGame",
-                  "displayName": "Assists Per Game",
-                  "shortDisplayName": "APG",
-                  "abbreviation": "AST",
-                  "leaders": [
-                    {
-                      "displayValue": "4.5",
-                      "value": 4.454545497894287,
-                      "athlete": {
-                        "id": "5457872",
-                        "fullName": "Will Davies",
-                        "displayName": "Will Davies",
-                        "shortName": "W. Davies",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5457872/will-davies"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5457872.png",
-                        "jersey": "12",
-                        "position": {
-                          "abbreviation": "G"
-                        },
-                        "team": {
-                          "id": "261"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "261"
-                      }
-                    }
-                  ]
                 }
               ]
             }
@@ -91078,15 +91148,15 @@
           "status": {
             "clock": 0.0,
             "displayClock": "0:00",
-            "period": 0,
+            "period": 2,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
-              "completed": false,
-              "description": "Scheduled",
-              "detail": "Sun, December 6th at 12:00 PM EST",
-              "shortDetail": "12/6 - 12:00 PM EST"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             }
           },
           "broadcasts": [
@@ -91102,20 +91172,6 @@
               "periods": 2
             }
           },
-          "tickets": [
-            {
-              "summary": "Tickets as low as $7",
-              "numberAvailable": 776,
-              "links": [
-                {
-                  "href": "https://www.vividseats.com/florida-gators-mens-basketball-tickets-stephen-c-oconnell-center---exactech-arena-12-6-2026--sports-ncaa-basketball/production/7350056?wsUser=717"
-                },
-                {
-                  "href": "https://www.vividseats.com/venues/stephen-c.-o'connell-center-_-tower-hill-arena-tickets.html?wsUser=717"
-                }
-              ]
-            }
-          ],
           "startDate": "2026-12-06T17:00Z",
           "broadcast": "SEC Network",
           "geoBroadcasts": [
@@ -91137,259 +91193,231 @@
               "region": "us"
             }
           ],
-          "odds": [
+          "highlights": [
             {
-              "provider": {
-                "id": "100",
-                "name": "DraftKings",
-                "priority": 1,
-                "logos": [
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
-                    "rel": [
-                      "light"
-                    ]
-                  },
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
-                    "rel": [
-                      "dark"
-                    ]
-                  }
+              "id": 50704756,
+              "cerebroId": "6b15b0487619c46f2ba47b60",
+              "source": "espn",
+              "headline": "Vermont Catamounts vs. Florida Gators: Game Highlights",
+              "description": "Vermont Catamounts vs. Florida Gators: Game Highlights",
+              "lastModified": "2026-12-06T18:58:21Z",
+              "originalPublishDate": "2026-12-06T18:58:17Z",
+              "duration": 82,
+              "timeRestrictions": {
+                "embargoDate": "2026-12-06T18:58:14Z",
+                "expirationDate": "2038-01-01T04:58:00Z"
+              },
+              "deviceRestrictions": {
+                "devices": [
+                  "settop",
+                  "tablet",
+                  "handset",
+                  "ipad",
+                  "desktop"
                 ],
-                "displayName": "DraftKings"
+                "type": "whitelist"
               },
-              "details": "FLA -32.5",
-              "overUnder": 139.5,
-              "spread": -32.5,
-              "awayTeamOdds": {
-                "favorite": false,
-                "underdog": true,
-                "team": {
-                  "id": "261",
-                  "uid": "s:40~l:41~t:261",
-                  "abbreviation": "UVM",
-                  "name": "Catamounts",
-                  "displayName": "Vermont Catamounts",
-                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/261.png"
-                },
-                "favoriteAtOpen": false
-              },
-              "homeTeamOdds": {
-                "favorite": true,
-                "underdog": false,
-                "team": {
-                  "id": "57",
-                  "uid": "s:40~l:41~t:57",
-                  "abbreviation": "FLA",
-                  "name": "Gators",
-                  "displayName": "Florida Gators",
-                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png"
-                },
-                "favoriteAtOpen": true
-              },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "close": {
-                    "odds": "OFF"
+              "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.jpg",
+              "links": {
+                "api": {
+                  "artwork": {
+                    "href": "https://artwork.api.espn.com/artwork/collections/media/ec88d190-f89c-4286-ad62-01bd954ac376"
                   },
-                  "open": {
-                    "odds": "OFF"
+                  "self": {
+                    "href": "https://content.core.api.espn.com/v1/video/clips/50704756"
                   }
                 },
-                "away": {
-                  "close": {
-                    "odds": "OFF"
+                "mobile": {
+                  "href": "https://watch.auth.api.espn.com/video/auth/brightcove/ec88d190-f89c-4286-ad62-01bd954ac376/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50704756/game-highlights",
+                  "alert": {
+                    "href": "https://m.espn.com/general/video/videoAlert?vid=50704756"
                   },
-                  "open": {
-                    "odds": "OFF"
+                  "progressiveDownload": {
+                    "href": "https://watch.auth.api.espn.com/video/auth/brightcove/ec88d190-f89c-4286-ad62-01bd954ac376/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50704756/game-highlights"
+                  },
+                  "source": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4"
+                  },
+                  "streaming": {
+                    "href": "https://watch.auth.api.espn.com/video/auth/brightcove/ec88d190-f89c-4286-ad62-01bd954ac376/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50704756/game-highlights"
+                  }
+                },
+                "source": {
+                  "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4",
+                  "HD": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4"
+                  },
+                  "HLS": {
+                    "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8",
+                    "9x16": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8"
+                    },
+                    "HD": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8"
+                    },
+                    "cmaf": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8",
+                      "9x16": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8"
+                      },
+                      "cmb": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8"
+                      }
+                    },
+                    "cmb": {
+                      "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8"
+                    },
+                    "shield": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/media/ec88d190-f89c-4286-ad62-01bd954ac376/asset"
+                    }
+                  },
+                  "flash": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4"
+                  },
+                  "full": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4"
+                  },
+                  "mezzanine": {
+                    "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4"
+                  }
+                },
+                "sportscenter": {
+                  "href": "sportscenter://x-callback-url/showVideo?videoID=50704756&videoDSI=000ed7e2a271f"
+                },
+                "web": {
+                  "href": "https://www.espn.com/video/clip/_/id/50704756/game-highlights",
+                  "self": {
+                    "href": "https://www.espn.com/video/clip/_/id/50704756/game-highlights",
+                    "dsi": {
+                      "href": "https://www.espn.com/video/clip?id=000ed7e2a271f"
+                    }
                   }
                 }
               },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "close": {
-                    "line": "-32.5",
-                    "odds": "-110",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "homeSpread",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35149337%3Foutcomes%3D0HC87573656N3250_1",
-                      "text": "Home Point Spread",
-                      "shortText": "Home Point Spread",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "mens-college-basketball",
-                          "sport": "basketball",
-                          "gameId": 401906776,
-                          "betSide": "none",
-                          "betType": "straight",
-                          "betDetails": "Spread:FLA-32.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "-34.5",
-                    "odds": "-110"
-                  }
-                },
-                "away": {
-                  "close": {
-                    "line": "+32.5",
-                    "odds": "-110",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "awaySpread",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35149337%3Foutcomes%3D0HC87573656P3250_3",
-                      "text": "Away Point Spread",
-                      "shortText": "Away Point Spread",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "mens-college-basketball",
-                          "sport": "basketball",
-                          "gameId": 401906776,
-                          "betSide": "none",
-                          "betType": "straight",
-                          "betDetails": "Spread:UVM+32.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "+34.5",
-                    "odds": "-110"
-                  }
-                }
+              "ad": {
+                "bundle": "sportscenter",
+                "sport": "ncb"
               },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "close": {
-                    "line": "o139.5",
-                    "odds": "-116",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "over",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35149337%3Foutcomes%3D0OU87573656O13950_1",
-                      "text": "Over Odds",
-                      "shortText": "Over Odds",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "mens-college-basketball",
-                          "sport": "basketball",
-                          "gameId": 401906776,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:139.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "o145.5",
-                    "odds": "-108"
-                  }
-                },
-                "under": {
-                  "close": {
-                    "line": "u139.5",
-                    "odds": "-105",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "under",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35149337%3Foutcomes%3D0OU87573656U13950_3",
-                      "text": "Under Odds",
-                      "shortText": "Under Odds",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "mens-college-basketball",
-                          "sport": "basketball",
-                          "gameId": 401906776,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:139.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "u145.5",
-                    "odds": "-112"
-                  }
-                }
-              },
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35149337",
-                "text": "See More Odds",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "tracking": {
-                  "campaign": "betting-integrations",
-                  "tags": {
-                    "league": "mens-college-basketball",
-                    "sport": "basketball",
-                    "gameId": 401906776,
-                    "betSide": "none",
-                    "betType": "straight"
-                  }
-                }
-              },
-              "header": {
-                "logo": {
-                  "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
-                  "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
-                  "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
-                  "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
-                },
-                "text": "Game Odds"
-              },
-              "footer": {
-                "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+              "tracking": {
+                "coverageType": "Final Game Highlight",
+                "leagueName": "NCAA Men's Basketball",
+                "program": "SEC Network",
+                "sportName": "basketball",
+                "trackingId": "dm_20261206_NCB_vermont_catamounts_vs_florida_gators_game_highlights",
+                "trackingName": "NCB_One-Play (Vermont Catamounts vs. Florida Gators: Game Highlights) 2026/12/06 ESHEET"
               }
             }
           ],
-          "highlights": []
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Rueben Chinyelu notched his third consecutive double-double, scoring 14 points and grabbing 13 rebounds, and No. 3 Florida bounced back from a home loss to Duke with an 87-47 victory against overmatched Vermont on Sunday.",
+              "shortLinkText": "Rueben Chinyelu notches another double-double as No. 3 Florida handles Vermont 87-47",
+              "video": [
+                {
+                  "id": 50704756,
+                  "source": "espn",
+                  "headline": "Vermont Catamounts vs. Florida Gators: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.jpg",
+                  "duration": 82,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NCAA Men's Basketball",
+                    "program": "SEC Network",
+                    "sportName": "basketball",
+                    "trackingId": "dm_20261206_NCB_vermont_catamounts_vs_florida_gators_game_highlights",
+                    "trackingName": "NCB_One-Play (Vermont Catamounts vs. Florida Gators: Game Highlights) 2026/12/06 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/ec88d190-f89c-4286-ad62-01bd954ac376"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50704756"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/ec88d190-f89c-4286-ad62-01bd954ac376/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50704756/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50704756"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/ec88d190-f89c-4286-ad62-01bd954ac376/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50704756/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/ec88d190-f89c-4286-ad62-01bd954ac376/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50704756/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/ec88d190-f89c-4286-ad62-01bd954ac376/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/09ac3b92-5146-4b21-8e4f-df92363f2064/09ac3b92-5146-4b21-8e4f-df92363f2064.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50704756&videoDSI=000ed7e2a271f"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50704756/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50704756/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=000ed7e2a271f"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
         }
       ],
       "links": [
@@ -91405,20 +91433,71 @@
           "shortText": "Gamecast",
           "isExternal": false,
           "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "boxscore",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401906776",
+          "text": "Box Score",
+          "shortText": "Box Score",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "highlights",
+            "desktop"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/video?gameId=401906776",
+          "text": "Highlights",
+          "shortText": "Highlights",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "pbp",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/playbyplay/_/gameId/401906776",
+          "text": "Play-by-Play",
+          "shortText": "Play-by-Play",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/recap?gameId=401906776",
+          "text": "Recap",
+          "shortText": "Recap",
+          "isExternal": false,
+          "isPremium": false
         }
       ],
       "status": {
         "clock": 0.0,
         "displayClock": "0:00",
-        "period": 0,
+        "period": 2,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
-          "completed": false,
-          "description": "Scheduled",
-          "detail": "Sun, December 6th at 12:00 PM EST",
-          "shortDetail": "12/6 - 12:00 PM EST"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
       }
     },
@@ -92198,7 +92277,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $51",
-              "numberAvailable": 4149,
+              "numberAvailable": 4016,
               "links": [
                 {
                   "href": "https://www.vividseats.com/jimmy-v-classic-tickets-madison-square-garden-12-8-2026--sports-ncaa-basketball/production/7398885?wsUser=717"
@@ -100459,7 +100538,7 @@
           "neutralSite": true,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "1834",
             "fullName": "Bridgestone Arena",
@@ -101208,8 +101287,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $37",
-              "numberAvailable": 3416,
+              "summary": "Tickets as low as $53",
+              "numberAvailable": 1390,
               "links": [
                 {
                   "href": "https://www.vividseats.com/tennessee-vols-mens-basketball-tickets-bridgestone-arena-12-6-2026--sports-ncaa-basketball/production/7096249?wsUser=717"
@@ -101262,9 +101341,9 @@
                   }
                 ]
               },
-              "details": "TENN -5.5",
+              "details": "TENN -4.5",
               "overUnder": 146.5,
-              "spread": -5.5,
+              "spread": -4.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -101364,8 +101443,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-5.5",
-                    "odds": "-105",
+                    "line": "-4.5",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -101373,7 +101452,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148309%3Foutcomes%3D0HC87570915N550_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148309%3Foutcomes%3D0HC87570915N450_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -101386,7 +101465,7 @@
                           "gameId": 401906855,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:TENN-5.5"
+                          "betDetails": "Spread:TENN-4.5"
                         }
                       }
                     }
@@ -101398,8 +101477,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+5.5",
-                    "odds": "-115",
+                    "line": "+4.5",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -101407,7 +101486,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148309%3Foutcomes%3D0HC87570915P550_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148309%3Foutcomes%3D0HC87570915P450_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -101420,7 +101499,7 @@
                           "gameId": 401906855,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:NCSU+5.5"
+                          "betDetails": "Spread:NCSU+4.5"
                         }
                       }
                     }
@@ -101437,7 +101516,7 @@
                 "over": {
                   "close": {
                     "line": "o146.5",
-                    "odds": "-105",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -101471,7 +101550,7 @@
                 "under": {
                   "close": {
                     "line": "u146.5",
-                    "odds": "-115",
+                    "odds": "-110",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -111454,7 +111533,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $7",
-              "numberAvailable": 1004,
+              "numberAvailable": 1061,
               "links": [
                 {
                   "href": "https://www.vividseats.com/texas-longhorns-mens-basketball-tickets-moody-center-atx-12-8-2026--sports-ncaa-basketball/production/7383703?wsUser=717"
@@ -122745,8 +122824,8 @@
                   "abbreviation": "Reb",
                   "leaders": [
                     {
-                      "displayValue": "8",
-                      "value": 8.0,
+                      "displayValue": "9",
+                      "value": 9.0,
                       "athlete": {
                         "id": "5210407",
                         "fullName": "Cameron Williams",
@@ -147823,7 +147902,7 @@
           "neutralSite": true,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "2561",
             "fullName": "T-Mobile Center",
@@ -148036,32 +148115,6 @@
                   "rankDisplayValue": "71st"
                 }
               ],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Season",
-                  "type": "total",
-                  "summary": "7-2"
-                },
-                {
-                  "name": "Home",
-                  "abbreviation": "Home",
-                  "type": "home",
-                  "summary": "6-1"
-                },
-                {
-                  "name": "Road",
-                  "abbreviation": "AWAY",
-                  "type": "road",
-                  "summary": "0-0"
-                },
-                {
-                  "name": "vs. Conf.",
-                  "abbreviation": "VS CONF",
-                  "type": "vsconf",
-                  "summary": "0-0"
-                }
-              ],
               "leaders": [
                 {
                   "name": "pointsPerGame",
@@ -148182,6 +148235,32 @@
                       }
                     }
                   ]
+                }
+              ],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Season",
+                  "type": "total",
+                  "summary": "7-2"
+                },
+                {
+                  "name": "Home",
+                  "abbreviation": "Home",
+                  "type": "home",
+                  "summary": "6-1"
+                },
+                {
+                  "name": "Road",
+                  "abbreviation": "AWAY",
+                  "type": "road",
+                  "summary": "0-0"
+                },
+                {
+                  "name": "vs. Conf.",
+                  "abbreviation": "VS CONF",
+                  "type": "vsconf",
+                  "summary": "0-0"
                 }
               ]
             },
@@ -148567,8 +148646,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $76",
-              "numberAvailable": 1669,
+              "summary": "Tickets as low as $81",
+              "numberAvailable": 690,
               "links": [
                 {
                   "href": "https://www.vividseats.com/border-showdown-tickets-t-mobile-center-12-6-2026--sports-ncaa-football/production/7110311?wsUser=717"
@@ -148619,11 +148698,12 @@
                       "dark"
                     ]
                   }
-                ]
+                ],
+                "displayName": "DraftKings"
               },
-              "details": "KU -6.5",
-              "overUnder": 152.5,
-              "spread": 6.5,
+              "details": "KU -5.5",
+              "overUnder": 151.5,
+              "spread": 5.5,
               "awayTeamOdds": {
                 "favorite": true,
                 "underdog": false,
@@ -148655,7 +148735,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+210",
+                    "odds": "+200",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -148687,7 +148767,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-258",
+                    "odds": "-245",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -148723,8 +148803,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "+6.5",
-                    "odds": "-113",
+                    "line": "+5.5",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -148732,7 +148812,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148307%3Foutcomes%3D0HC87570909P650_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148307%3Foutcomes%3D0HC87570909P550_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -148745,7 +148825,7 @@
                           "gameId": 401909791,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:MIZ+6.5"
+                          "betDetails": "Spread:MIZ+5.5"
                         }
                       }
                     }
@@ -148757,8 +148837,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "-6.5",
-                    "odds": "-107",
+                    "line": "-5.5",
+                    "odds": "-113",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -148766,7 +148846,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148307%3Foutcomes%3D0HC87570909N650_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148307%3Foutcomes%3D0HC87570909N550_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -148779,7 +148859,7 @@
                           "gameId": 401909791,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:KU-6.5"
+                          "betDetails": "Spread:KU-5.5"
                         }
                       }
                     }
@@ -148795,8 +148875,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o152.5",
-                    "odds": "-113",
+                    "line": "o151.5",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -148804,7 +148884,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148307%3Foutcomes%3D0OU87570909O15250_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148307%3Foutcomes%3D0OU87570909O15150_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -148817,7 +148897,7 @@
                           "gameId": 401909791,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:152.5"
+                          "betDetails": "Over:151.5"
                         }
                       }
                     }
@@ -148829,8 +148909,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u152.5",
-                    "odds": "-107",
+                    "line": "u151.5",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -148838,7 +148918,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148307%3Foutcomes%3D0OU87570909U15250_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35148307%3Foutcomes%3D0OU87570909U15150_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -148851,7 +148931,7 @@
                           "gameId": 401909791,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:152.5"
+                          "betDetails": "Under:151.5"
                         }
                       }
                     }
@@ -194694,8 +194774,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $31",
-              "numberAvailable": 156,
+              "summary": "Tickets as low as $28",
+              "numberAvailable": 148,
               "links": [
                 {
                   "href": "https://www.vividseats.com/san-diego-toreros-mens-basketball-tickets-jenny-craig-pavilion-12-8-2026--sports-ncaa-basketball/production/7647887?wsUser=717"
@@ -205109,7 +205189,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "496",
             "fullName": "Haas Pavilion",
@@ -205853,8 +205933,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $25",
-              "numberAvailable": 465,
+              "summary": "Tickets as low as $22",
+              "numberAvailable": 190,
               "links": [
                 {
                   "href": "https://www.vividseats.com/california-golden-bears-mens-basketball-tickets-haas-pavilion-12-6-2026--sports-ncaa-basketball/production/7536121?wsUser=717"
@@ -206010,7 +206090,7 @@
                 "home": {
                   "close": {
                     "line": "+9.5",
-                    "odds": "-104",
+                    "odds": "-108",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -206044,7 +206124,7 @@
                 "away": {
                   "close": {
                     "line": "-9.5",
-                    "odds": "-117",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -206082,7 +206162,7 @@
                 "over": {
                   "close": {
                     "line": "o151.5",
-                    "odds": "-107",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -206116,7 +206196,7 @@
                 "under": {
                   "close": {
                     "line": "u151.5",
-                    "odds": "-113",
+                    "odds": "-116",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -208152,7 +208232,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $8",
-              "numberAvailable": 446,
+              "numberAvailable": 444,
               "links": [
                 {
                   "href": "https://www.vividseats.com/ole-miss-rebels-mens-basketball-tickets-the-sandy-and-john-black-pavilion-at-ole-miss-12-7-2026--sports-ncaa-basketball/production/7600224?wsUser=717"
@@ -250577,8 +250657,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $6",
-              "numberAvailable": 1069,
+              "summary": "Tickets as low as $5",
+              "numberAvailable": 1370,
               "links": [
                 {
                   "href": "https://www.vividseats.com/virginia-cavaliers-mens-basketball-tickets-credit-one-stadium-12-8-2026--sports-ncaa-basketball/production/7532399?wsUser=717"
@@ -277591,7 +277671,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $6",
-              "numberAvailable": 433,
+              "numberAvailable": 413,
               "links": [
                 {
                   "href": "https://www.vividseats.com/st-johns-red-storm-mens-basketball-tickets-carnesecca-arena-12-8-2026--sports-ncaa-basketball/production/7555658?wsUser=717"
@@ -281233,7 +281313,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $7",
-              "numberAvailable": 1174,
+              "numberAvailable": 1153,
               "links": [
                 {
                   "href": "https://www.vividseats.com/uconn-huskies-mens-basketball-tickets-gampel-pavilion-12-8-2026--sports-ncaa-basketball/production/7581917?wsUser=717"
@@ -306088,7 +306168,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $9",
-              "numberAvailable": 595,
+              "numberAvailable": 812,
               "links": [
                 {
                   "href": "https://www.vividseats.com/texas-tech-red-raiders-mens-basketball-tickets-united-supermarkets-arena-12-8-2026--sports-ncaa-basketball/production/7436699?wsUser=717"
@@ -356174,8 +356254,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $19",
-              "numberAvailable": 797,
+              "summary": "Tickets as low as $21",
+              "numberAvailable": 724,
               "links": [
                 {
                   "href": "https://www.vividseats.com/iowa-hawkeyes-mens-basketball-tickets-carver-hawkeye-arena-10-1-2026--sports-ncaa-basketball/production/7025797?wsUser=717"
@@ -356203,6 +356283,306 @@
               },
               "lang": "en",
               "region": "us"
+            }
+          ],
+          "odds": [
+            {
+              "provider": {
+                "id": "100",
+                "name": "DraftKings",
+                "priority": 1,
+                "logos": [
+                  {
+                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+                    "rel": [
+                      "light"
+                    ]
+                  },
+                  {
+                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+                    "rel": [
+                      "dark"
+                    ]
+                  }
+                ],
+                "displayName": "DraftKings"
+              },
+              "details": "IOWA -2.5",
+              "overUnder": 139.5,
+              "spread": -2.5,
+              "awayTeamOdds": {
+                "favorite": false,
+                "underdog": true,
+                "team": {
+                  "id": "84",
+                  "uid": "s:40~l:41~t:84",
+                  "abbreviation": "IU",
+                  "name": "Hoosiers",
+                  "displayName": "Indiana Hoosiers",
+                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/84.png"
+                },
+                "favoriteAtOpen": false
+              },
+              "homeTeamOdds": {
+                "favorite": true,
+                "underdog": false,
+                "team": {
+                  "id": "2294",
+                  "uid": "s:40~l:41~t:2294",
+                  "abbreviation": "IOWA",
+                  "name": "Hawkeyes",
+                  "displayName": "Iowa Hawkeyes",
+                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png"
+                },
+                "favoriteAtOpen": true
+              },
+              "moneyline": {
+                "displayName": "Moneyline",
+                "shortDisplayName": "ML",
+                "home": {
+                  "close": {
+                    "odds": "-155",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "home",
+                        "desktop",
+                        "bets",
+                        "draftkings"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35153441%3Foutcomes%3D0ML87583311_1",
+                      "text": "Home Bet",
+                      "shortText": "Home Bet",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921882,
+                          "betSide": "home",
+                          "betType": "straight"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "odds": "-155"
+                  }
+                },
+                "away": {
+                  "close": {
+                    "odds": "+130",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "away",
+                        "desktop",
+                        "bets",
+                        "draftkings"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35153441%3Foutcomes%3D0ML87583311_3",
+                      "text": "Away Bet",
+                      "shortText": "Away Bet",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921882,
+                          "betSide": "away",
+                          "betType": "straight"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "odds": "+130"
+                  }
+                }
+              },
+              "pointSpread": {
+                "displayName": "Spread",
+                "shortDisplayName": "Spread",
+                "home": {
+                  "close": {
+                    "line": "-2.5",
+                    "odds": "-115",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "homeSpread",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35153441%3Foutcomes%3D0HC87583311N250_1",
+                      "text": "Home Point Spread",
+                      "shortText": "Home Point Spread",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921882,
+                          "betSide": "none",
+                          "betType": "straight",
+                          "betDetails": "Spread:IOWA-2.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "-2.5",
+                    "odds": "-107"
+                  }
+                },
+                "away": {
+                  "close": {
+                    "line": "+2.5",
+                    "odds": "-106",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "awaySpread",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35153441%3Foutcomes%3D0HC87583311P250_3",
+                      "text": "Away Point Spread",
+                      "shortText": "Away Point Spread",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921882,
+                          "betSide": "none",
+                          "betType": "straight",
+                          "betDetails": "Spread:IU+2.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "+2.5",
+                    "odds": "-113"
+                  }
+                }
+              },
+              "total": {
+                "displayName": "Total",
+                "shortDisplayName": "Total",
+                "over": {
+                  "close": {
+                    "line": "o139.5",
+                    "odds": "-116",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "over",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35153441%3Foutcomes%3D0OU87583311O13950_1",
+                      "text": "Over Odds",
+                      "shortText": "Over Odds",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921882,
+                          "betSide": "over",
+                          "betType": "straight",
+                          "betDetails": "Over:139.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "o139.5",
+                    "odds": "-106"
+                  }
+                },
+                "under": {
+                  "close": {
+                    "line": "u139.5",
+                    "odds": "-105",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "under",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35153441%3Foutcomes%3D0OU87583311U13950_3",
+                      "text": "Under Odds",
+                      "shortText": "Under Odds",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921882,
+                          "betSide": "under",
+                          "betType": "straight",
+                          "betDetails": "Under:139.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "u139.5",
+                    "odds": "-114"
+                  }
+                }
+              },
+              "link": {
+                "language": "en-US",
+                "rel": [
+                  "game",
+                  "desktop",
+                  "bets"
+                ],
+                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35153441",
+                "text": "See More Odds",
+                "shortText": "Game",
+                "isExternal": true,
+                "isPremium": false,
+                "tracking": {
+                  "campaign": "betting-integrations",
+                  "tags": {
+                    "league": "mens-college-basketball",
+                    "sport": "basketball",
+                    "gameId": 401921882,
+                    "betSide": "none",
+                    "betType": "straight"
+                  }
+                }
+              },
+              "header": {
+                "logo": {
+                  "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+                  "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+                  "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+                  "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+                },
+                "text": "Game Odds"
+              },
+              "footer": {
+                "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+              }
             }
           ],
           "highlights": []
@@ -357014,7 +357394,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $48",
-              "numberAvailable": 234,
+              "numberAvailable": 226,
               "links": [
                 {
                   "href": "https://www.vividseats.com/minnesota-golden-gophers-mens-basketball-tickets-williams-arena-10-1-2026--sports-ncaa-basketball/production/7026030?wsUser=717"
@@ -357852,8 +358232,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $9",
-              "numberAvailable": 5568,
+              "summary": "Tickets as low as $8",
+              "numberAvailable": 5530,
               "links": [
                 {
                   "href": "https://www.vividseats.com/penn-state-nittany-lions-mens-basketball-tickets-bryce-jordan-center-10-8-2026--sports-ncaa-basketball/production/7026400?wsUser=717"
