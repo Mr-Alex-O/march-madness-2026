@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-08T11:23:52Z",
+  "ts": "2026-12-08T22:35:50Z",
   "events": [
     {
       "id": "401856478",
@@ -81371,7 +81371,7 @@
           "neutralSite": true,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "1830",
             "fullName": "Madison Square Garden",
@@ -82121,8 +82121,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $61",
-              "numberAvailable": 3463,
+              "summary": "Tickets as low as $56",
+              "numberAvailable": 1334,
               "links": [
                 {
                   "href": "https://www.vividseats.com/jimmy-v-classic-tickets-madison-square-garden-12-8-2026--sports-ncaa-basketball/production/7398885?wsUser=717"
@@ -82173,7 +82173,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -82189,10 +82189,10 @@
                     ]
                   }
                 ],
-                "displayName": "Draft Kings"
+                "displayName": "DraftKings"
               },
               "details": "HOU -11.5",
-              "overUnder": 156.5,
+              "overUnder": 157.5,
               "spread": -11.5,
               "awayTeamOdds": {
                 "favorite": false,
@@ -82232,7 +82232,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160311%3Foutcomes%3D0ML87599853_1",
                       "text": "Home Bet",
@@ -82264,7 +82264,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160311%3Foutcomes%3D0ML87599853_3",
                       "text": "Away Bet",
@@ -82294,7 +82294,7 @@
                 "home": {
                   "close": {
                     "line": "-11.5",
-                    "odds": "-107",
+                    "odds": "-102",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -82328,7 +82328,7 @@
                 "away": {
                   "close": {
                     "line": "+11.5",
-                    "odds": "-113",
+                    "odds": "-118",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -82365,8 +82365,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o156.5",
-                    "odds": "-113",
+                    "line": "o157.5",
+                    "odds": "-108",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -82374,7 +82374,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160311%3Foutcomes%3D0OU87599853O15650_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160311%3Foutcomes%3D0OU87599853O15750_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -82387,7 +82387,7 @@
                           "gameId": 401906764,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:156.5"
+                          "betDetails": "Over:157.5"
                         }
                       }
                     }
@@ -82399,8 +82399,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u156.5",
-                    "odds": "-107",
+                    "line": "u157.5",
+                    "odds": "-111",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -82408,7 +82408,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160311%3Foutcomes%3D0OU87599853U15650_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160311%3Foutcomes%3D0OU87599853U15750_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -82421,7 +82421,7 @@
                           "gameId": 401906764,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:156.5"
+                          "betDetails": "Under:157.5"
                         }
                       }
                     }
@@ -91606,6 +91606,9 @@
                     "dsi": {
                       "href": "https://www.espn.com/video/clip?id=000ed7e2a271f"
                     }
+                  },
+                  "short": {
+                    "href": "https://www.espn.com/video/clip/_/id/50704756/game-highlights"
                   }
                 }
               },
@@ -91841,7 +91844,7 @@
           "neutralSite": true,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "1830",
             "fullName": "Madison Square Garden",
@@ -92591,8 +92594,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $61",
-              "numberAvailable": 3463,
+              "summary": "Tickets as low as $56",
+              "numberAvailable": 1334,
               "links": [
                 {
                   "href": "https://www.vividseats.com/jimmy-v-classic-tickets-madison-square-garden-12-8-2026--sports-ncaa-basketball/production/7398885?wsUser=717"
@@ -92643,7 +92646,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -92660,9 +92663,9 @@
                   }
                 ]
               },
-              "details": "DUKE -11.5",
-              "overUnder": 156.5,
-              "spread": -11.5,
+              "details": "DUKE -12.5",
+              "overUnder": 154.5,
+              "spread": -12.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -92701,7 +92704,7 @@
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160340%3Foutcomes%3D0ML87599882_1",
                       "text": "Home Bet",
@@ -92733,7 +92736,7 @@
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160340%3Foutcomes%3D0ML87599882_3",
                       "text": "Away Bet",
@@ -92762,8 +92765,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-11.5",
-                    "odds": "-111",
+                    "line": "-12.5",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -92771,7 +92774,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160340%3Foutcomes%3D0HC87599882N1150_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160340%3Foutcomes%3D0HC87599882N1250_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -92784,7 +92787,7 @@
                           "gameId": 401906786,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:DUKE-11.5"
+                          "betDetails": "Spread:DUKE-12.5"
                         }
                       }
                     }
@@ -92796,8 +92799,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+11.5",
-                    "odds": "-109",
+                    "line": "+12.5",
+                    "odds": "-113",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -92805,7 +92808,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160340%3Foutcomes%3D0HC87599882P1150_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160340%3Foutcomes%3D0HC87599882P1250_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -92818,7 +92821,7 @@
                           "gameId": 401906786,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:UGA+11.5"
+                          "betDetails": "Spread:UGA+12.5"
                         }
                       }
                     }
@@ -92834,8 +92837,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o156.5",
-                    "odds": "-111",
+                    "line": "o154.5",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -92843,7 +92846,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160340%3Foutcomes%3D0OU87599882O15650_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160340%3Foutcomes%3D0OU87599882O15450_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -92856,7 +92859,7 @@
                           "gameId": 401906786,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:156.5"
+                          "betDetails": "Over:154.5"
                         }
                       }
                     }
@@ -92868,8 +92871,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u156.5",
-                    "odds": "-109",
+                    "line": "u154.5",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -92877,7 +92880,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160340%3Foutcomes%3D0OU87599882U15650_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160340%3Foutcomes%3D0OU87599882U15450_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -92890,7 +92893,7 @@
                           "gameId": 401906786,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:156.5"
+                          "betDetails": "Under:154.5"
                         }
                       }
                     }
@@ -111449,7 +111452,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "7317",
             "fullName": "Moody Center",
@@ -112194,7 +112197,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $6",
-              "numberAvailable": 753,
+              "numberAvailable": 778,
               "links": [
                 {
                   "href": "https://www.vividseats.com/texas-longhorns-mens-basketball-tickets-moody-center-atx-12-8-2026--sports-ncaa-basketball/production/7383703?wsUser=717"
@@ -112230,7 +112233,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -112247,9 +112250,9 @@
                   }
                 ]
               },
-              "details": "TEX -40.5",
-              "overUnder": 155.5,
-              "spread": -40.5,
+              "details": "TEX -38.5",
+              "overUnder": 156.5,
+              "spread": -38.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -112301,8 +112304,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-40.5",
-                    "odds": "-108",
+                    "line": "-38.5",
+                    "odds": "-104",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -112310,7 +112313,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160335%3Foutcomes%3D0HC87599877N4050_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160335%3Foutcomes%3D0HC87599877N3850_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -112323,7 +112326,7 @@
                           "gameId": 401906871,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:TEX-40.5"
+                          "betDetails": "Spread:TEX-38.5"
                         }
                       }
                     }
@@ -112335,8 +112338,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+40.5",
-                    "odds": "-112",
+                    "line": "+38.5",
+                    "odds": "-116",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -112344,7 +112347,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160335%3Foutcomes%3D0HC87599877P4050_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160335%3Foutcomes%3D0HC87599877P3850_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -112357,7 +112360,7 @@
                           "gameId": 401906871,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:JKST+40.5"
+                          "betDetails": "Spread:JKST+38.5"
                         }
                       }
                     }
@@ -112373,8 +112376,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o155.5",
-                    "odds": "-105",
+                    "line": "o156.5",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -112382,7 +112385,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160335%3Foutcomes%3D0OU87599877O15550_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160335%3Foutcomes%3D0OU87599877O15650_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -112395,7 +112398,7 @@
                           "gameId": 401906871,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:155.5"
+                          "betDetails": "Over:156.5"
                         }
                       }
                     }
@@ -112407,8 +112410,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u155.5",
-                    "odds": "-115",
+                    "line": "u156.5",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -112416,7 +112419,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160335%3Foutcomes%3D0OU87599877U15550_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160335%3Foutcomes%3D0OU87599877U15650_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -112429,7 +112432,7 @@
                           "gameId": 401906871,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:155.5"
+                          "betDetails": "Under:156.5"
                         }
                       }
                     }
@@ -127731,8 +127734,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $68",
-              "numberAvailable": 4985,
+              "summary": "Tickets as low as $69",
+              "numberAvailable": 4469,
               "links": [
                 {
                   "href": "https://www.vividseats.com/pittsburgh-panthers-mens-basketball-tickets-ppg-paints-arena-12-9-2026--sports-ncaa-basketball/production/7187064?wsUser=717"
@@ -127762,6 +127765,306 @@
               },
               "lang": "en",
               "region": "us"
+            }
+          ],
+          "odds": [
+            {
+              "provider": {
+                "id": "100",
+                "name": "DraftKings",
+                "priority": 1,
+                "logos": [
+                  {
+                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+                    "rel": [
+                      "light"
+                    ]
+                  },
+                  {
+                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+                    "rel": [
+                      "dark"
+                    ]
+                  }
+                ],
+                "displayName": "DraftKings"
+              },
+              "details": "WVU -1.5",
+              "overUnder": 136.5,
+              "spread": 1.5,
+              "awayTeamOdds": {
+                "favorite": true,
+                "underdog": false,
+                "team": {
+                  "id": "277",
+                  "uid": "s:40~l:41~t:277",
+                  "abbreviation": "WVU",
+                  "name": "Mountaineers",
+                  "displayName": "West Virginia Mountaineers",
+                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png"
+                },
+                "favoriteAtOpen": true
+              },
+              "homeTeamOdds": {
+                "favorite": false,
+                "underdog": true,
+                "team": {
+                  "id": "221",
+                  "uid": "s:40~l:41~t:221",
+                  "abbreviation": "PITT",
+                  "name": "Panthers",
+                  "displayName": "Pittsburgh Panthers",
+                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png"
+                },
+                "favoriteAtOpen": false
+              },
+              "moneyline": {
+                "displayName": "Moneyline",
+                "shortDisplayName": "ML",
+                "home": {
+                  "close": {
+                    "odds": "+100",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "home",
+                        "desktop",
+                        "bets",
+                        "draftkings"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166135%3Foutcomes%3D0ML87614271_1",
+                      "text": "Home Bet",
+                      "shortText": "Home Bet",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401909712,
+                          "betSide": "home",
+                          "betType": "straight"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "odds": "+105"
+                  }
+                },
+                "away": {
+                  "close": {
+                    "odds": "-120",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "away",
+                        "desktop",
+                        "bets",
+                        "draftkings"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166135%3Foutcomes%3D0ML87614271_3",
+                      "text": "Away Bet",
+                      "shortText": "Away Bet",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401909712,
+                          "betSide": "away",
+                          "betType": "straight"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "odds": "-125"
+                  }
+                }
+              },
+              "pointSpread": {
+                "displayName": "Spread",
+                "shortDisplayName": "Spread",
+                "home": {
+                  "close": {
+                    "line": "+1.5",
+                    "odds": "-117",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "homeSpread",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166135%3Foutcomes%3D0HC87614271P150_1",
+                      "text": "Home Point Spread",
+                      "shortText": "Home Point Spread",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401909712,
+                          "betSide": "none",
+                          "betType": "straight",
+                          "betDetails": "Spread:PITT+1.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "+1.5",
+                    "odds": "-117"
+                  }
+                },
+                "away": {
+                  "close": {
+                    "line": "-1.5",
+                    "odds": "-104",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "awaySpread",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166135%3Foutcomes%3D0HC87614271N150_3",
+                      "text": "Away Point Spread",
+                      "shortText": "Away Point Spread",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401909712,
+                          "betSide": "none",
+                          "betType": "straight",
+                          "betDetails": "Spread:WVU-1.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "-1.5",
+                    "odds": "-104"
+                  }
+                }
+              },
+              "total": {
+                "displayName": "Total",
+                "shortDisplayName": "Total",
+                "over": {
+                  "close": {
+                    "line": "o136.5",
+                    "odds": "-105",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "over",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166135%3Foutcomes%3D0OU87614271O13650_1",
+                      "text": "Over Odds",
+                      "shortText": "Over Odds",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401909712,
+                          "betSide": "over",
+                          "betType": "straight",
+                          "betDetails": "Over:136.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "o137.5",
+                    "odds": "-110"
+                  }
+                },
+                "under": {
+                  "close": {
+                    "line": "u136.5",
+                    "odds": "-115",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "under",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166135%3Foutcomes%3D0OU87614271U13650_3",
+                      "text": "Under Odds",
+                      "shortText": "Under Odds",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401909712,
+                          "betSide": "under",
+                          "betType": "straight",
+                          "betDetails": "Under:136.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "u137.5",
+                    "odds": "-110"
+                  }
+                }
+              },
+              "link": {
+                "language": "en-US",
+                "rel": [
+                  "game",
+                  "desktop",
+                  "bets"
+                ],
+                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166135",
+                "text": "See More Odds",
+                "shortText": "Game",
+                "isExternal": true,
+                "isPremium": false,
+                "tracking": {
+                  "campaign": "betting-integrations",
+                  "tags": {
+                    "league": "mens-college-basketball",
+                    "sport": "basketball",
+                    "gameId": 401909712,
+                    "betSide": "none",
+                    "betType": "straight"
+                  }
+                }
+              },
+              "header": {
+                "logo": {
+                  "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+                  "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+                  "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+                  "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+                },
+                "text": "Game Odds"
+              },
+              "footer": {
+                "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+              }
             }
           ],
           "highlights": []
@@ -142236,8 +142539,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $47",
-              "numberAvailable": 1093,
+              "summary": "Tickets as low as $46",
+              "numberAvailable": 720,
               "links": [
                 {
                   "href": "https://www.vividseats.com/iowa-hawkeyes-mens-basketball-tickets-carver-hawkeye-arena-12-10-2026--sports-ncaa-basketball/production/7309568?wsUser=717"
@@ -151418,6 +151721,9 @@
                     "dsi": {
                       "href": "https://www.espn.com/video/clip?id=77154e9dadf8a"
                     }
+                  },
+                  "short": {
+                    "href": "https://www.espn.com/video/clip/_/id/50709108/kansas-wins-big-road-missouri"
                   }
                 }
               },
@@ -159071,8 +159377,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $29",
-              "numberAvailable": 69,
+              "summary": "Tickets as low as $18",
+              "numberAvailable": 77,
               "links": [
                 {
                   "href": "https://www.vividseats.com/fordham-rams-mens-basketball-tickets-rose-hill-gym-12-10-2026--sports-ncaa-basketball/production/7609123?wsUser=717"
@@ -162178,7 +162484,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $11",
-              "numberAvailable": 2052,
+              "numberAvailable": 2270,
               "links": [
                 {
                   "href": "https://www.vividseats.com/austin-peay-governors-mens-basketball-tickets-fm-bank-arena-12-10-2026--sports-ncaa-basketball/production/7667253?wsUser=717"
@@ -162230,8 +162536,8 @@
       ],
       "weather": {
         "displayValue": "Partly sunny w/ showers",
-        "temperature": 52,
-        "highTemperature": 52,
+        "temperature": 50,
+        "highTemperature": 50,
         "conditionId": "14"
       },
       "status": {
@@ -198321,7 +198627,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "501",
             "fullName": "Jenny Craig Pavilion",
@@ -199102,7 +199408,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -199120,7 +199426,7 @@
                 ]
               },
               "details": "USC -10.5",
-              "overUnder": 149.5,
+              "overUnder": 148.5,
               "spread": 10.5,
               "awayTeamOdds": {
                 "favorite": true,
@@ -199153,14 +199459,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+470",
+                    "odds": "+455",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160349%3Foutcomes%3D0ML87599891_1",
                       "text": "Home Bet",
@@ -199185,14 +199491,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-650",
+                    "odds": "-625",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160349%3Foutcomes%3D0ML87599891_3",
                       "text": "Away Bet",
@@ -199293,8 +199599,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o149.5",
-                    "odds": "-110",
+                    "line": "o148.5",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -199302,7 +199608,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160349%3Foutcomes%3D0OU87599891O14950_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160349%3Foutcomes%3D0OU87599891O14850_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -199315,7 +199621,7 @@
                           "gameId": 401917563,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:149.5"
+                          "betDetails": "Over:148.5"
                         }
                       }
                     }
@@ -199327,8 +199633,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u149.5",
-                    "odds": "-110",
+                    "line": "u148.5",
+                    "odds": "-113",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -199336,7 +199642,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160349%3Foutcomes%3D0OU87599891U14950_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160349%3Foutcomes%3D0OU87599891U14850_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -199349,7 +199655,7 @@
                           "gameId": 401917563,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:149.5"
+                          "betDetails": "Under:148.5"
                         }
                       }
                     }
@@ -199433,7 +199739,7 @@
     {
       "id": "401917565",
       "uid": "s:40~l:41~e:401917565",
-      "date": "2026-12-10T19:00Z",
+      "date": "2026-12-10T21:00Z",
       "name": "Lamar Cardinals at Portland Pilots",
       "shortName": "LAM @ PORT",
       "season": {
@@ -199445,7 +199751,7 @@
         {
           "id": "401917565",
           "uid": "s:40~l:41~e:401917565~c:401917565",
-          "date": "2026-12-10T19:00Z",
+          "date": "2026-12-10T21:00Z",
           "attendance": 0,
           "type": {
             "id": "1",
@@ -200180,8 +200486,8 @@
               "state": "pre",
               "completed": false,
               "description": "Scheduled",
-              "detail": "Thu, December 10th at 2:00 PM EST",
-              "shortDetail": "12/10 - 2:00 PM EST"
+              "detail": "Thu, December 10th at 4:00 PM EST",
+              "shortDetail": "12/10 - 4:00 PM EST"
             }
           },
           "broadcasts": [
@@ -200211,7 +200517,7 @@
               ]
             }
           ],
-          "startDate": "2026-12-10T19:00Z",
+          "startDate": "2026-12-10T21:00Z",
           "broadcast": "ESPN+",
           "geoBroadcasts": [
             {
@@ -200260,8 +200566,8 @@
           "state": "pre",
           "completed": false,
           "description": "Scheduled",
-          "detail": "Thu, December 10th at 2:00 PM EST",
-          "shortDetail": "12/10 - 2:00 PM EST"
+          "detail": "Thu, December 10th at 4:00 PM EST",
+          "shortDetail": "12/10 - 4:00 PM EST"
         }
       }
     },
@@ -211447,6 +211753,116 @@
               "region": "us"
             }
           ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Ace Glass III scored 18 points, Tyler Tanner and Chandler Bing scored 16 points each, and No. 12 Vanderbilt remained undefeated by taking down California 87-70 on Sunday night.",
+              "shortLinkText": "Ace Glass scores 18 and No. 12 Vanderbilt stays unbeaten by beating California 87-70",
+              "video": [
+                {
+                  "id": 50710718,
+                  "source": "espn",
+                  "headline": "Vanderbilt Commodores vs. California Golden Bears: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.jpg",
+                  "duration": 84,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NCAA Men's Basketball",
+                    "program": "ACC Network",
+                    "sportName": "basketball",
+                    "trackingId": "dm_20261207_NCB_vanderbilt_commodores_vs_california_golden_bears_game_highlights",
+                    "trackingName": "NCB_One-Play (Vanderbilt Commodores vs. California Golden Bears: Game Highlights) 2026/12/07 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/657acce3-5365-48e1-ad6f-c10eb8ee654f"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50710718"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/657acce3-5365-48e1-ad6f-c10eb8ee654f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50710718/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50710718"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/657acce3-5365-48e1-ad6f-c10eb8ee654f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50710718/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/657acce3-5365-48e1-ad6f-c10eb8ee654f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50710718/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/657acce3-5365-48e1-ad6f-c10eb8ee654f/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50710718&videoDSI=11caf1c2ee474"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50710718/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50710718/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=11caf1c2ee474"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
           "highlights": [
             {
               "id": 50710718,
@@ -211560,116 +211976,6 @@
                 "trackingId": "dm_20261207_NCB_vanderbilt_commodores_vs_california_golden_bears_game_highlights",
                 "trackingName": "NCB_One-Play (Vanderbilt Commodores vs. California Golden Bears: Game Highlights) 2026/12/07 ESHEET"
               }
-            }
-          ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— Ace Glass III scored 18 points, Tyler Tanner and Chandler Bing scored 16 points each, and No. 12 Vanderbilt remained undefeated by taking down California 87-70 on Sunday night.",
-              "shortLinkText": "Ace Glass scores 18 and No. 12 Vanderbilt stays unbeaten by beating California 87-70",
-              "video": [
-                {
-                  "id": 50710718,
-                  "source": "espn",
-                  "headline": "Vanderbilt Commodores vs. California Golden Bears: Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.jpg",
-                  "duration": 84,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NCAA Men's Basketball",
-                    "program": "ACC Network",
-                    "sportName": "basketball",
-                    "trackingId": "dm_20261207_NCB_vanderbilt_commodores_vs_california_golden_bears_game_highlights",
-                    "trackingName": "NCB_One-Play (Vanderbilt Commodores vs. California Golden Bears: Game Highlights) 2026/12/07 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/657acce3-5365-48e1-ad6f-c10eb8ee654f"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50710718"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/657acce3-5365-48e1-ad6f-c10eb8ee654f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50710718/game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50710718"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/657acce3-5365-48e1-ad6f-c10eb8ee654f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50710718/game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/657acce3-5365-48e1-ad6f-c10eb8ee654f/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50710718/game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/657acce3-5365-48e1-ad6f-c10eb8ee654f/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/92fe6ffd-99f8-4753-a40c-844ebf61747e/92fe6ffd-99f8-4753-a40c-844ebf61747e.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50710718&videoDSI=11caf1c2ee474"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50710718/game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50710718/game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=11caf1c2ee474"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
             }
           ]
         }
@@ -212525,7 +212831,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $10",
-              "numberAvailable": 420,
+              "numberAvailable": 336,
               "links": [
                 {
                   "href": "https://www.vividseats.com/california-golden-bears-mens-basketball-tickets-haas-pavilion-12-10-2026--sports-ncaa-basketball/production/7536123?wsUser=717"
@@ -215689,8 +215995,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $16",
-              "numberAvailable": 562,
+              "summary": "Tickets as low as $12",
+              "numberAvailable": 370,
               "links": [
                 {
                   "href": "https://www.vividseats.com/delaware-blue-hens-mens-basketball-tickets-bob-carpenter-center-at-university-of-delaware-12-10-2026--sports-ncaa-basketball/production/7651894?wsUser=717"
@@ -245126,7 +245432,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $15",
-              "numberAvailable": 346,
+              "numberAvailable": 401,
               "links": [
                 {
                   "href": "https://www.vividseats.com/virginia-tech-hokies-mens-basketball-tickets-cassell-coliseum-12-10-2026--sports-ncaa-basketball/production/7457632?wsUser=717"
@@ -259039,7 +259345,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "1927",
             "fullName": "John Paul Jones Arena",
@@ -259784,7 +260090,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $5",
-              "numberAvailable": 1150,
+              "numberAvailable": 1203,
               "links": [
                 {
                   "href": "https://www.vividseats.com/virginia-cavaliers-mens-basketball-tickets-credit-one-stadium-12-8-2026--sports-ncaa-basketball/production/7532399?wsUser=717"
@@ -259820,7 +260126,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -259837,9 +260143,9 @@
                   }
                 ]
               },
-              "details": "UVA -33.5",
+              "details": "UVA -31.5",
               "overUnder": 153.5,
-              "spread": -33.5,
+              "spread": -31.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -259891,8 +260197,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-33.5",
-                    "odds": "-109",
+                    "line": "-31.5",
+                    "odds": "-116",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -259900,7 +260206,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160316%3Foutcomes%3D0HC87599858N3350_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160316%3Foutcomes%3D0HC87599858N3150_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -259913,7 +260219,7 @@
                           "gameId": 401920431,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:UVA-33.5"
+                          "betDetails": "Spread:UVA-31.5"
                         }
                       }
                     }
@@ -259925,8 +260231,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+33.5",
-                    "odds": "-111",
+                    "line": "+31.5",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -259934,7 +260240,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160316%3Foutcomes%3D0HC87599858P3350_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160316%3Foutcomes%3D0HC87599858P3150_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -259947,7 +260253,7 @@
                           "gameId": 401920431,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:BCU+33.5"
+                          "betDetails": "Spread:BCU+31.5"
                         }
                       }
                     }
@@ -259964,7 +260270,7 @@
                 "over": {
                   "close": {
                     "line": "o153.5",
-                    "odds": "-109",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -259998,7 +260304,7 @@
                 "under": {
                   "close": {
                     "line": "u153.5",
-                    "odds": "-111",
+                    "odds": "-113",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -286303,7 +286609,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "2019",
             "fullName": "Carnesecca Arena",
@@ -287048,7 +287354,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $5",
-              "numberAvailable": 427,
+              "numberAvailable": 326,
               "links": [
                 {
                   "href": "https://www.vividseats.com/st-johns-red-storm-mens-basketball-tickets-carnesecca-arena-12-8-2026--sports-ncaa-basketball/production/7555658?wsUser=717"
@@ -287084,7 +287390,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -287101,9 +287407,9 @@
                   }
                 ]
               },
-              "details": "SJU -40.5",
-              "overUnder": 144.5,
-              "spread": -40.5,
+              "details": "SJU -37.5",
+              "overUnder": 142.5,
+              "spread": -37.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -287155,8 +287461,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-40.5",
-                    "odds": "-108",
+                    "line": "-37.5",
+                    "odds": "-111",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -287164,7 +287470,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160313%3Foutcomes%3D0HC87599855N4050_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160313%3Foutcomes%3D0HC87599855N3750_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -287177,7 +287483,7 @@
                           "gameId": 401920684,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:SJU-40.5"
+                          "betDetails": "Spread:SJU-37.5"
                         }
                       }
                     }
@@ -287189,8 +287495,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+40.5",
-                    "odds": "-112",
+                    "line": "+37.5",
+                    "odds": "-109",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -287198,7 +287504,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160313%3Foutcomes%3D0HC87599855P4050_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160313%3Foutcomes%3D0HC87599855P3750_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -287211,7 +287517,7 @@
                           "gameId": 401920684,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:WAG+40.5"
+                          "betDetails": "Spread:WAG+37.5"
                         }
                       }
                     }
@@ -287227,8 +287533,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o144.5",
-                    "odds": "-111",
+                    "line": "o142.5",
+                    "odds": "-108",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -287236,7 +287542,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160313%3Foutcomes%3D0OU87599855O14450_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160313%3Foutcomes%3D0OU87599855O14250_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -287249,7 +287555,7 @@
                           "gameId": 401920684,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:144.5"
+                          "betDetails": "Over:142.5"
                         }
                       }
                     }
@@ -287261,8 +287567,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u144.5",
-                    "odds": "-109",
+                    "line": "u142.5",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -287270,7 +287576,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160313%3Foutcomes%3D0OU87599855U14450_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160313%3Foutcomes%3D0OU87599855U14250_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -287283,7 +287589,7 @@
                           "gameId": 401920684,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:144.5"
+                          "betDetails": "Under:142.5"
                         }
                       }
                     }
@@ -290199,7 +290505,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "1956",
             "fullName": "M&T Bank Center at Gampel Pavilion",
@@ -290412,6 +290718,32 @@
                   "rankDisplayValue": "340th"
                 }
               ],
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Season",
+                  "type": "total",
+                  "summary": "5-3"
+                },
+                {
+                  "name": "Home",
+                  "abbreviation": "Home",
+                  "type": "home",
+                  "summary": "4-0"
+                },
+                {
+                  "name": "Road",
+                  "abbreviation": "AWAY",
+                  "type": "road",
+                  "summary": "0-1"
+                },
+                {
+                  "name": "vs. Conf.",
+                  "abbreviation": "VS CONF",
+                  "type": "vsconf",
+                  "summary": "0-0"
+                }
+              ],
               "leaders": [
                 {
                   "name": "pointsPerGame",
@@ -290532,32 +290864,6 @@
                       }
                     }
                   ]
-                }
-              ],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Season",
-                  "type": "total",
-                  "summary": "5-3"
-                },
-                {
-                  "name": "Home",
-                  "abbreviation": "Home",
-                  "type": "home",
-                  "summary": "4-0"
-                },
-                {
-                  "name": "Road",
-                  "abbreviation": "AWAY",
-                  "type": "road",
-                  "summary": "0-1"
-                },
-                {
-                  "name": "vs. Conf.",
-                  "abbreviation": "VS CONF",
-                  "type": "vsconf",
-                  "summary": "0-0"
                 }
               ]
             },
@@ -290941,7 +291247,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $7",
-              "numberAvailable": 886,
+              "numberAvailable": 675,
               "links": [
                 {
                   "href": "https://www.vividseats.com/uconn-huskies-mens-basketball-tickets-gampel-pavilion-12-8-2026--sports-ncaa-basketball/production/7581917?wsUser=717"
@@ -290975,7 +291281,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -290992,9 +291298,9 @@
                   }
                 ]
               },
-              "details": "CONN -43.5",
+              "details": "CONN -42.5",
               "overUnder": 141.5,
-              "spread": -43.5,
+              "spread": -42.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -291046,8 +291352,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-43.5",
-                    "odds": "-116",
+                    "line": "-42.5",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -291055,7 +291361,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160327%3Foutcomes%3D0HC87599869N4350_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160327%3Foutcomes%3D0HC87599869N4250_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -291068,7 +291374,7 @@
                           "gameId": 401920688,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:CONN-43.5"
+                          "betDetails": "Spread:CONN-42.5"
                         }
                       }
                     }
@@ -291080,8 +291386,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+43.5",
-                    "odds": "-104",
+                    "line": "+42.5",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -291089,7 +291395,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160327%3Foutcomes%3D0HC87599869P4350_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160327%3Foutcomes%3D0HC87599869P4250_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -291102,7 +291408,7 @@
                           "gameId": 401920688,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:MVSU+43.5"
+                          "betDetails": "Spread:MVSU+42.5"
                         }
                       }
                     }
@@ -291119,7 +291425,7 @@
                 "over": {
                   "close": {
                     "line": "o141.5",
-                    "odds": "-114",
+                    "odds": "-116",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -291153,7 +291459,7 @@
                 "under": {
                   "close": {
                     "line": "u141.5",
-                    "odds": "-106",
+                    "odds": "-104",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -298272,7 +298578,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $40",
-              "numberAvailable": 154,
+              "numberAvailable": 341,
               "links": [
                 {
                   "href": "https://www.vividseats.com/st-thomas-tommies-mens-basketball-tickets-lee-and-penny-anderson-arena-12-10-2026--sports-ncaa-basketball/production/7710762?wsUser=717"
@@ -319342,7 +319648,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "2047",
             "fullName": "United Supermarkets Arena",
@@ -320086,8 +320392,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $9",
-              "numberAvailable": 375,
+              "summary": "Tickets as low as $8",
+              "numberAvailable": 518,
               "links": [
                 {
                   "href": "https://www.vividseats.com/texas-tech-red-raiders-mens-basketball-tickets-united-supermarkets-arena-12-8-2026--sports-ncaa-basketball/production/7436699?wsUser=717"
@@ -320123,7 +320429,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -320195,7 +320501,7 @@
                 "home": {
                   "close": {
                     "line": "-32.5",
-                    "odds": "-112",
+                    "odds": "-108",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -320229,7 +320535,7 @@
                 "away": {
                   "close": {
                     "line": "+32.5",
-                    "odds": "-108",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -320267,7 +320573,7 @@
                 "over": {
                   "close": {
                     "line": "o143.5",
-                    "odds": "-109",
+                    "odds": "-113",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -320301,7 +320607,7 @@
                 "under": {
                   "close": {
                     "line": "u143.5",
-                    "odds": "-111",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -351139,8 +351445,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $68",
-              "numberAvailable": 932,
+              "summary": "Tickets as low as $65",
+              "numberAvailable": 903,
               "links": [
                 {
                   "href": "https://www.vividseats.com/byu-cougars-mens-basketball-tickets-marriott-center-12-9-2026--sports-ncaa-basketball/production/6994980?wsUser=717"
@@ -351168,6 +351474,305 @@
               },
               "lang": "en",
               "region": "us"
+            }
+          ],
+          "odds": [
+            {
+              "provider": {
+                "id": "100",
+                "name": "DraftKings",
+                "priority": 1,
+                "logos": [
+                  {
+                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+                    "rel": [
+                      "light"
+                    ]
+                  },
+                  {
+                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+                    "rel": [
+                      "dark"
+                    ]
+                  }
+                ]
+              },
+              "details": "BYU -5.5",
+              "overUnder": 163.5,
+              "spread": -5.5,
+              "awayTeamOdds": {
+                "favorite": false,
+                "underdog": true,
+                "team": {
+                  "id": "328",
+                  "uid": "s:40~l:41~t:328",
+                  "abbreviation": "USU",
+                  "name": "Aggies",
+                  "displayName": "Utah State Aggies",
+                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png"
+                },
+                "favoriteAtOpen": false
+              },
+              "homeTeamOdds": {
+                "favorite": true,
+                "underdog": false,
+                "team": {
+                  "id": "252",
+                  "uid": "s:40~l:41~t:252",
+                  "abbreviation": "BYU",
+                  "name": "Cougars",
+                  "displayName": "BYU Cougars",
+                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png"
+                },
+                "favoriteAtOpen": true
+              },
+              "moneyline": {
+                "displayName": "Moneyline",
+                "shortDisplayName": "ML",
+                "home": {
+                  "close": {
+                    "odds": "-185",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "home",
+                        "desktop",
+                        "bets",
+                        "draftkings"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166120%3Foutcomes%3D0ML87614252_1",
+                      "text": "Home Bet",
+                      "shortText": "Home Bet",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921743,
+                          "betSide": "home",
+                          "betType": "straight"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "odds": "-175"
+                  }
+                },
+                "away": {
+                  "close": {
+                    "odds": "+154",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "away",
+                        "desktop",
+                        "bets",
+                        "draftkings"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166120%3Foutcomes%3D0ML87614252_3",
+                      "text": "Away Bet",
+                      "shortText": "Away Bet",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921743,
+                          "betSide": "away",
+                          "betType": "straight"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "odds": "+145"
+                  }
+                }
+              },
+              "pointSpread": {
+                "displayName": "Spread",
+                "shortDisplayName": "Spread",
+                "home": {
+                  "close": {
+                    "line": "-5.5",
+                    "odds": "-109",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "homeSpread",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166120%3Foutcomes%3D0HC87614252N550_1",
+                      "text": "Home Point Spread",
+                      "shortText": "Home Point Spread",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921743,
+                          "betSide": "none",
+                          "betType": "straight",
+                          "betDetails": "Spread:BYU-5.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "-4.5",
+                    "odds": "-115"
+                  }
+                },
+                "away": {
+                  "close": {
+                    "line": "+5.5",
+                    "odds": "-111",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "awaySpread",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166120%3Foutcomes%3D0HC87614252P550_3",
+                      "text": "Away Point Spread",
+                      "shortText": "Away Point Spread",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921743,
+                          "betSide": "none",
+                          "betType": "straight",
+                          "betDetails": "Spread:USU+5.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "+4.5",
+                    "odds": "-105"
+                  }
+                }
+              },
+              "total": {
+                "displayName": "Total",
+                "shortDisplayName": "Total",
+                "over": {
+                  "close": {
+                    "line": "o163.5",
+                    "odds": "-110",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "over",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166120%3Foutcomes%3D0OU87614252O16350_1",
+                      "text": "Over Odds",
+                      "shortText": "Over Odds",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921743,
+                          "betSide": "over",
+                          "betType": "straight",
+                          "betDetails": "Over:163.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "o163.5",
+                    "odds": "-110"
+                  }
+                },
+                "under": {
+                  "close": {
+                    "line": "u163.5",
+                    "odds": "-110",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "under",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166120%3Foutcomes%3D0OU87614252U16350_3",
+                      "text": "Under Odds",
+                      "shortText": "Under Odds",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921743,
+                          "betSide": "under",
+                          "betType": "straight",
+                          "betDetails": "Under:163.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "u163.5",
+                    "odds": "-110"
+                  }
+                }
+              },
+              "link": {
+                "language": "en-US",
+                "rel": [
+                  "game",
+                  "desktop",
+                  "bets"
+                ],
+                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166120",
+                "text": "See More Odds",
+                "shortText": "Game",
+                "isExternal": true,
+                "isPremium": false,
+                "tracking": {
+                  "campaign": "betting-integrations",
+                  "tags": {
+                    "league": "mens-college-basketball",
+                    "sport": "basketball",
+                    "gameId": 401921743,
+                    "betSide": "none",
+                    "betType": "straight"
+                  }
+                }
+              },
+              "header": {
+                "logo": {
+                  "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+                  "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+                  "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+                  "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+                },
+                "text": "Game Odds"
+              },
+              "footer": {
+                "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+              }
             }
           ],
           "highlights": []
@@ -371448,7 +372053,7 @@
           "neutralSite": false,
           "conferenceCompetition": true,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "2094",
             "fullName": "The Barn by Blue Cross and Blue Shield of Minnesota",
@@ -372233,7 +372838,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -372251,7 +372856,7 @@
                 ]
               },
               "details": "ILL -11.5",
-              "overUnder": 159.5,
+              "overUnder": 162.5,
               "spread": 11.5,
               "awayTeamOdds": {
                 "favorite": true,
@@ -372284,14 +372889,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+455",
+                    "odds": "+500",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160323%3Foutcomes%3D0ML87599865_1",
                       "text": "Home Bet",
@@ -372316,14 +372921,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-625",
+                    "odds": "-700",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160323%3Foutcomes%3D0ML87599865_3",
                       "text": "Away Bet",
@@ -372353,7 +372958,7 @@
                 "home": {
                   "close": {
                     "line": "+11.5",
-                    "odds": "-118",
+                    "odds": "-105",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -372387,7 +372992,7 @@
                 "away": {
                   "close": {
                     "line": "-11.5",
-                    "odds": "-103",
+                    "odds": "-115",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -372424,8 +373029,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o159.5",
-                    "odds": "-109",
+                    "line": "o162.5",
+                    "odds": "-108",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -372433,7 +373038,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160323%3Foutcomes%3D0OU87599865O15950_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160323%3Foutcomes%3D0OU87599865O16250_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -372446,7 +373051,7 @@
                           "gameId": 401921883,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:159.5"
+                          "betDetails": "Over:162.5"
                         }
                       }
                     }
@@ -372458,8 +373063,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u159.5",
-                    "odds": "-111",
+                    "line": "u162.5",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -372467,7 +373072,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160323%3Foutcomes%3D0OU87599865U15950_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160323%3Foutcomes%3D0OU87599865U16250_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -372480,7 +373085,7 @@
                           "gameId": 401921883,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:159.5"
+                          "betDetails": "Under:162.5"
                         }
                       }
                     }
@@ -372586,7 +373191,7 @@
           "neutralSite": false,
           "conferenceCompetition": true,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "1942",
             "fullName": "Bryce Jordan Center",
@@ -373336,8 +373941,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $9",
-              "numberAvailable": 2876,
+              "summary": "Tickets as low as $7",
+              "numberAvailable": 1430,
               "links": [
                 {
                   "href": "https://www.vividseats.com/penn-state-nittany-lions-mens-basketball-tickets-bryce-jordan-center-10-8-2026--sports-ncaa-basketball/production/7026400?wsUser=717"
@@ -373371,7 +373976,7 @@
             {
               "provider": {
                 "id": "100",
-                "name": "Draft Kings",
+                "name": "DraftKings",
                 "priority": 1,
                 "logos": [
                   {
@@ -373388,9 +373993,9 @@
                   }
                 ]
               },
-              "details": "NEB -7.5",
-              "overUnder": 152.5,
-              "spread": 7.5,
+              "details": "NEB -8.5",
+              "overUnder": 153.5,
+              "spread": 8.5,
               "awayTeamOdds": {
                 "favorite": true,
                 "underdog": false,
@@ -373422,14 +374027,14 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+295",
+                    "odds": "+310",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "home",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160337%3Foutcomes%3D0ML87599879_1",
                       "text": "Home Bet",
@@ -373454,14 +374059,14 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-375",
+                    "odds": "-395",
                     "link": {
                       "language": "en-US",
                       "rel": [
                         "away",
                         "desktop",
                         "bets",
-                        "draft-kings"
+                        "draftkings"
                       ],
                       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160337%3Foutcomes%3D0ML87599879_3",
                       "text": "Away Bet",
@@ -373490,8 +374095,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "+7.5",
-                    "odds": "-106",
+                    "line": "+8.5",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -373499,7 +374104,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160337%3Foutcomes%3D0HC87599879P750_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160337%3Foutcomes%3D0HC87599879P850_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -373512,7 +374117,7 @@
                           "gameId": 401921884,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:PSU+7.5"
+                          "betDetails": "Spread:PSU+8.5"
                         }
                       }
                     }
@@ -373524,8 +374129,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "-7.5",
-                    "odds": "-114",
+                    "line": "-8.5",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -373533,7 +374138,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160337%3Foutcomes%3D0HC87599879N750_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160337%3Foutcomes%3D0HC87599879N850_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -373546,7 +374151,7 @@
                           "gameId": 401921884,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:NEB-7.5"
+                          "betDetails": "Spread:NEB-8.5"
                         }
                       }
                     }
@@ -373562,8 +374167,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o152.5",
-                    "odds": "-110",
+                    "line": "o153.5",
+                    "odds": "-108",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -373571,7 +374176,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160337%3Foutcomes%3D0OU87599879O15250_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160337%3Foutcomes%3D0OU87599879O15350_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -373584,7 +374189,7 @@
                           "gameId": 401921884,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:152.5"
+                          "betDetails": "Over:153.5"
                         }
                       }
                     }
@@ -373596,8 +374201,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u152.5",
-                    "odds": "-110",
+                    "line": "u153.5",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -373605,7 +374210,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160337%3Foutcomes%3D0OU87599879U15250_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35160337%3Foutcomes%3D0OU87599879U15350_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -373618,7 +374223,7 @@
                           "gameId": 401921884,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:152.5"
+                          "betDetails": "Under:153.5"
                         }
                       }
                     }
@@ -374474,8 +375079,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $26",
-              "numberAvailable": 606,
+              "summary": "Tickets as low as $17",
+              "numberAvailable": 382,
               "links": [
                 {
                   "href": "https://www.vividseats.com/maryland-terrapins-mens-basketball-tickets-xfinity-center---md-10-9-2026--sports-ncaa-basketball/production/7025879?wsUser=717"
@@ -374503,6 +375108,305 @@
               },
               "lang": "en",
               "region": "us"
+            }
+          ],
+          "odds": [
+            {
+              "provider": {
+                "id": "100",
+                "name": "DraftKings",
+                "priority": 1,
+                "logos": [
+                  {
+                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+                    "rel": [
+                      "light"
+                    ]
+                  },
+                  {
+                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+                    "rel": [
+                      "dark"
+                    ]
+                  }
+                ]
+              },
+              "details": "MSU -3.5",
+              "overUnder": 145.5,
+              "spread": 3.5,
+              "awayTeamOdds": {
+                "favorite": true,
+                "underdog": false,
+                "team": {
+                  "id": "127",
+                  "uid": "s:40~l:41~t:127",
+                  "abbreviation": "MSU",
+                  "name": "Spartans",
+                  "displayName": "Michigan State Spartans",
+                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/127.png"
+                },
+                "favoriteAtOpen": true
+              },
+              "homeTeamOdds": {
+                "favorite": false,
+                "underdog": true,
+                "team": {
+                  "id": "120",
+                  "uid": "s:40~l:41~t:120",
+                  "abbreviation": "MD",
+                  "name": "Terrapins",
+                  "displayName": "Maryland Terrapins",
+                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/120.png"
+                },
+                "favoriteAtOpen": false
+              },
+              "moneyline": {
+                "displayName": "Moneyline",
+                "shortDisplayName": "ML",
+                "home": {
+                  "close": {
+                    "odds": "+145",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "home",
+                        "desktop",
+                        "bets",
+                        "draftkings"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166125%3Foutcomes%3D0ML87614256_1",
+                      "text": "Home Bet",
+                      "shortText": "Home Bet",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921886,
+                          "betSide": "home",
+                          "betType": "straight"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "odds": "+145"
+                  }
+                },
+                "away": {
+                  "close": {
+                    "odds": "-175",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "away",
+                        "desktop",
+                        "bets",
+                        "draftkings"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166125%3Foutcomes%3D0ML87614256_3",
+                      "text": "Away Bet",
+                      "shortText": "Away Bet",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921886,
+                          "betSide": "away",
+                          "betType": "straight"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "odds": "-175"
+                  }
+                }
+              },
+              "pointSpread": {
+                "displayName": "Spread",
+                "shortDisplayName": "Spread",
+                "home": {
+                  "close": {
+                    "line": "+3.5",
+                    "odds": "-115",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "homeSpread",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166125%3Foutcomes%3D0HC87614256P350_1",
+                      "text": "Home Point Spread",
+                      "shortText": "Home Point Spread",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921886,
+                          "betSide": "none",
+                          "betType": "straight",
+                          "betDetails": "Spread:MD+3.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "+3.5",
+                    "odds": "-106"
+                  }
+                },
+                "away": {
+                  "close": {
+                    "line": "-3.5",
+                    "odds": "-106",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "awaySpread",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166125%3Foutcomes%3D0HC87614256N350_3",
+                      "text": "Away Point Spread",
+                      "shortText": "Away Point Spread",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921886,
+                          "betSide": "none",
+                          "betType": "straight",
+                          "betDetails": "Spread:MSU-3.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "-3.5",
+                    "odds": "-114"
+                  }
+                }
+              },
+              "total": {
+                "displayName": "Total",
+                "shortDisplayName": "Total",
+                "over": {
+                  "close": {
+                    "line": "o145.5",
+                    "odds": "-105",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "over",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166125%3Foutcomes%3D0OU87614256O14550_1",
+                      "text": "Over Odds",
+                      "shortText": "Over Odds",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921886,
+                          "betSide": "over",
+                          "betType": "straight",
+                          "betDetails": "Over:145.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "o144.5",
+                    "odds": "-110"
+                  }
+                },
+                "under": {
+                  "close": {
+                    "line": "u145.5",
+                    "odds": "-115",
+                    "link": {
+                      "language": "en-US",
+                      "rel": [
+                        "under",
+                        "desktop",
+                        "bets"
+                      ],
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166125%3Foutcomes%3D0OU87614256U14550_3",
+                      "text": "Under Odds",
+                      "shortText": "Under Odds",
+                      "isExternal": true,
+                      "isPremium": false,
+                      "tracking": {
+                        "campaign": "betting-integrations",
+                        "tags": {
+                          "league": "mens-college-basketball",
+                          "sport": "basketball",
+                          "gameId": 401921886,
+                          "betSide": "under",
+                          "betType": "straight",
+                          "betDetails": "Under:145.5"
+                        }
+                      }
+                    }
+                  },
+                  "open": {
+                    "line": "u144.5",
+                    "odds": "-110"
+                  }
+                }
+              },
+              "link": {
+                "language": "en-US",
+                "rel": [
+                  "game",
+                  "desktop",
+                  "bets"
+                ],
+                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35166125",
+                "text": "See More Odds",
+                "shortText": "Game",
+                "isExternal": true,
+                "isPremium": false,
+                "tracking": {
+                  "campaign": "betting-integrations",
+                  "tags": {
+                    "league": "mens-college-basketball",
+                    "sport": "basketball",
+                    "gameId": 401921886,
+                    "betSide": "none",
+                    "betType": "straight"
+                  }
+                }
+              },
+              "header": {
+                "logo": {
+                  "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+                  "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+                  "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+                  "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+                },
+                "text": "Game Odds"
+              },
+              "footer": {
+                "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+              }
             }
           ],
           "highlights": []
@@ -384705,7 +385609,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $22",
-              "numberAvailable": 37,
+              "numberAvailable": 35,
               "links": [
                 {
                   "href": "https://www.vividseats.com/illinois-state-redbirds-mens-basketball-tickets-cefcu-arena-12-10-2026--sports-ncaa-basketball/production/7683446?wsUser=717"
@@ -392496,8 +393400,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $38",
-              "numberAvailable": 12,
+              "summary": "Tickets as low as $32",
+              "numberAvailable": 10,
               "links": [
                 {
                   "href": "https://www.vividseats.com/mcneese-state-cowboys-mens-basketball-tickets-townsley-law-arena-12-10-2026--sports-ncaa-basketball/production/7805088?wsUser=717"
