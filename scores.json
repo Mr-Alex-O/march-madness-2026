@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-23T16:38:24Z",
+  "ts": "2026-12-23T21:30:52Z",
   "events": [
     {
       "id": "401856478",
@@ -329460,7 +329460,7 @@
           "neutralSite": false,
           "conferenceCompetition": true,
           "playByPlayAvailable": false,
-          "recent": false,
+          "recent": true,
           "venue": {
             "id": "1826",
             "fullName": "Prudential Center",
@@ -330210,8 +330210,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $65",
-              "numberAvailable": 426,
+              "summary": "Tickets as low as $82",
+              "numberAvailable": 222,
               "links": [
                 {
                   "href": "https://www.vividseats.com/seton-hall-pirates-mens-basketball-tickets-prudential-center-12-23-2026--sports-ncaa-basketball/production/7555386?wsUser=717"
@@ -330260,10 +330260,11 @@
                       "dark"
                     ]
                   }
-                ]
+                ],
+                "displayName": "DraftKings"
               },
               "details": "SJU -7.5",
-              "overUnder": 141.5,
+              "overUnder": 140.5,
               "spread": 7.5,
               "awayTeamOdds": {
                 "favorite": true,
@@ -330296,7 +330297,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+268",
+                    "odds": "+278",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -330328,7 +330329,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-335",
+                    "odds": "-349",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -330365,7 +330366,7 @@
                 "home": {
                   "close": {
                     "line": "+7.5",
-                    "odds": "-110",
+                    "odds": "-103",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -330399,7 +330400,7 @@
                 "away": {
                   "close": {
                     "line": "-7.5",
-                    "odds": "-110",
+                    "odds": "-117",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -330436,8 +330437,8 @@
                 "shortDisplayName": "Total",
                 "over": {
                   "close": {
-                    "line": "o141.5",
-                    "odds": "-109",
+                    "line": "o140.5",
+                    "odds": "-108",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -330445,7 +330446,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241330%3Foutcomes%3D0OU87793892O14150_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241330%3Foutcomes%3D0OU87793892O14050_1",
                       "text": "Over Odds",
                       "shortText": "Over Odds",
                       "isExternal": true,
@@ -330458,7 +330459,7 @@
                           "gameId": 401920577,
                           "betSide": "over",
                           "betType": "straight",
-                          "betDetails": "Over:141.5"
+                          "betDetails": "Over:140.5"
                         }
                       }
                     }
@@ -330470,8 +330471,8 @@
                 },
                 "under": {
                   "close": {
-                    "line": "u141.5",
-                    "odds": "-111",
+                    "line": "u140.5",
+                    "odds": "-112",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -330479,7 +330480,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241330%3Foutcomes%3D0OU87793892U14150_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241330%3Foutcomes%3D0OU87793892U14050_3",
                       "text": "Under Odds",
                       "shortText": "Under Odds",
                       "isExternal": true,
@@ -330492,7 +330493,7 @@
                           "gameId": 401920577,
                           "betSide": "under",
                           "betType": "straight",
-                          "betDetails": "Under:141.5"
+                          "betDetails": "Under:140.5"
                         }
                       }
                     }
@@ -330597,7 +330598,7 @@
           "timeValid": true,
           "neutralSite": false,
           "conferenceCompetition": true,
-          "playByPlayAvailable": false,
+          "playByPlayAvailable": true,
           "recent": true,
           "venue": {
             "id": "64",
@@ -330715,178 +330716,106 @@
                 "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/41.png",
                 "conferenceId": "4"
               },
-              "score": "0",
-              "curatedRank": {
-                "current": 21
-              },
+              "score": "56",
+              "linescores": [
+                {
+                  "value": 41.0,
+                  "displayValue": "41",
+                  "period": 1
+                },
+                {
+                  "value": 15.0,
+                  "displayValue": "15",
+                  "period": 2
+                }
+              ],
               "statistics": [
                 {
                   "name": "rebounds",
                   "abbreviation": "REB",
-                  "displayValue": "422",
-                  "rankDisplayValue": "182nd"
+                  "displayValue": "26"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
-                  "displayValue": "35.2",
-                  "rankDisplayValue": "Tied-284th"
+                  "displayValue": "26.0"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "203",
-                  "rankDisplayValue": "Tied-171st"
+                  "displayValue": "10"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
-                  "displayValue": "726",
-                  "rankDisplayValue": "Tied-323rd"
+                  "displayValue": "37"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
-                  "displayValue": "328",
-                  "rankDisplayValue": "Tied-295th"
+                  "displayValue": "19"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
-                  "displayValue": "45.2",
-                  "rankDisplayValue": "202nd"
+                  "displayValue": "51.4"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
-                  "displayValue": "78.7",
-                  "rankDisplayValue": "58th"
+                  "displayValue": "100.0"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
-                  "displayValue": "267",
-                  "rankDisplayValue": "Tied-222nd"
+                  "displayValue": "14"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
-                  "displayValue": "210",
-                  "rankDisplayValue": "Tied-137th"
+                  "displayValue": "14"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
-                  "displayValue": "977",
-                  "rankDisplayValue": "Tied-264th"
+                  "displayValue": "56"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "336",
-                  "rankDisplayValue": "Tied-165th"
+                  "displayValue": "12"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
-                  "displayValue": "111",
-                  "rankDisplayValue": "Tied-187th"
+                  "displayValue": "4"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
-                  "displayValue": "81.4",
-                  "rankDisplayValue": "122nd"
+                  "displayValue": "56.0"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "16.9",
-                  "rankDisplayValue": "91st"
+                  "displayValue": "10.0"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "33.0",
-                  "rankDisplayValue": "290th"
-                }
-              ],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Season",
-                  "type": "total",
-                  "summary": "8-4"
-                },
-                {
-                  "name": "Home",
-                  "abbreviation": "Home",
-                  "type": "home",
-                  "summary": "7-0"
-                },
-                {
-                  "name": "Road",
-                  "abbreviation": "AWAY",
-                  "type": "road",
-                  "summary": "0-1"
-                },
-                {
-                  "name": "vs. Conf.",
-                  "abbreviation": "VS CONF",
-                  "type": "vsconf",
-                  "summary": "0-0"
+                  "displayValue": "33.3"
                 }
               ],
               "leaders": [
                 {
-                  "name": "pointsPerGame",
-                  "displayName": "Points Per Game",
-                  "shortDisplayName": "PPG",
-                  "abbreviation": "PTS",
+                  "name": "points",
+                  "displayName": "Points",
+                  "shortDisplayName": "Pts",
+                  "abbreviation": "Pts",
                   "leaders": [
                     {
-                      "displayValue": "17.2",
-                      "value": 17.25,
-                      "athlete": {
-                        "id": "5196916",
-                        "fullName": "Braylon Mullins",
-                        "displayName": "Braylon Mullins",
-                        "shortName": "B. Mullins",
-                        "links": [
-                          {
-                            "rel": [
-                              "playercard",
-                              "desktop",
-                              "athlete"
-                            ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5196916/braylon-mullins"
-                          }
-                        ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5196916.png",
-                        "jersey": "24",
-                        "position": {
-                          "abbreviation": "G"
-                        },
-                        "team": {
-                          "id": "41"
-                        },
-                        "active": true
-                      },
-                      "team": {
-                        "id": "41"
-                      }
-                    }
-                  ]
-                },
-                {
-                  "name": "reboundsPerGame",
-                  "displayName": "Rebounds Per Game",
-                  "shortDisplayName": "RPG",
-                  "abbreviation": "REB",
-                  "leaders": [
-                    {
-                      "displayValue": "7.4",
-                      "value": 7.416666507720947,
+                      "displayValue": "13",
+                      "value": 13.0,
                       "athlete": {
                         "id": "5292585",
                         "fullName": "Colben Landrew",
@@ -330919,19 +330848,19 @@
                   ]
                 },
                 {
-                  "name": "assistsPerGame",
-                  "displayName": "Assists Per Game",
-                  "shortDisplayName": "APG",
-                  "abbreviation": "AST",
+                  "name": "rebounds",
+                  "displayName": "Rebounds",
+                  "shortDisplayName": "Reb",
+                  "abbreviation": "Reb",
                   "leaders": [
                     {
-                      "displayValue": "6.4",
-                      "value": 6.416666507720947,
+                      "displayValue": "8",
+                      "value": 8.0,
                       "athlete": {
-                        "id": "5054083",
-                        "fullName": "Silas Demary Jr.",
-                        "displayName": "Silas Demary Jr.",
-                        "shortName": "S. Demary Jr.",
+                        "id": "5292585",
+                        "fullName": "Colben Landrew",
+                        "displayName": "Colben Landrew",
+                        "shortName": "C. Landrew",
                         "links": [
                           {
                             "rel": [
@@ -330939,11 +330868,51 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5054083/silas-demary-jr"
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5292585/colben-landrew"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5054083.png",
-                        "jersey": "5",
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5292585.png",
+                        "jersey": "3",
+                        "position": {
+                          "abbreviation": "F"
+                        },
+                        "team": {
+                          "id": "41"
+                        },
+                        "active": true
+                      },
+                      "team": {
+                        "id": "41"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assists",
+                  "displayName": "Assists",
+                  "shortDisplayName": "Ast",
+                  "abbreviation": "Ast",
+                  "leaders": [
+                    {
+                      "displayValue": "3",
+                      "value": 3.0,
+                      "athlete": {
+                        "id": "5196916",
+                        "fullName": "Braylon Mullins",
+                        "displayName": "Braylon Mullins",
+                        "shortName": "B. Mullins",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5196916/braylon-mullins"
+                          }
+                        ],
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5196916.png",
+                        "jersey": "24",
                         "position": {
                           "abbreviation": "G"
                         },
@@ -330957,6 +330926,75 @@
                       }
                     }
                   ]
+                },
+                {
+                  "name": "rating",
+                  "displayName": "Rating",
+                  "shortDisplayName": "RAT",
+                  "abbreviation": "RAT",
+                  "leaders": [
+                    {
+                      "displayValue": "12 PTS, 7 REB, 3 BLK",
+                      "value": 30.399999618530273,
+                      "athlete": {
+                        "id": "5292602",
+                        "fullName": "Na'jai Hines",
+                        "displayName": "Na'jai Hines",
+                        "shortName": "N. Hines",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5292602/najai-hines"
+                          }
+                        ],
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5292602.png",
+                        "jersey": "9",
+                        "position": {
+                          "abbreviation": "C"
+                        },
+                        "team": {
+                          "id": "41"
+                        },
+                        "active": true
+                      },
+                      "team": {
+                        "id": "41"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "curatedRank": {
+                "current": 21
+              },
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Season",
+                  "type": "total",
+                  "summary": "8-4"
+                },
+                {
+                  "name": "Home",
+                  "abbreviation": "Home",
+                  "type": "home",
+                  "summary": "7-0"
+                },
+                {
+                  "name": "Road",
+                  "abbreviation": "AWAY",
+                  "type": "road",
+                  "summary": "0-1"
+                },
+                {
+                  "name": "vs. Conf.",
+                  "abbreviation": "VS CONF",
+                  "type": "vsconf",
+                  "summary": "0-0"
                 }
               ]
             },
@@ -331066,138 +331104,106 @@
                 "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/46.png",
                 "conferenceId": "4"
               },
-              "score": "0",
-              "curatedRank": {
-                "current": 99
-              },
+              "score": "32",
+              "linescores": [
+                {
+                  "value": 20.0,
+                  "displayValue": "20",
+                  "period": 1
+                },
+                {
+                  "value": 12.0,
+                  "displayValue": "12",
+                  "period": 2
+                }
+              ],
               "statistics": [
                 {
                   "name": "rebounds",
                   "abbreviation": "REB",
-                  "displayValue": "464",
-                  "rankDisplayValue": "Tied-490th"
+                  "displayValue": "18"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
-                  "displayValue": "35.7",
-                  "rankDisplayValue": "263rd"
+                  "displayValue": "18.0"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "236",
-                  "rankDisplayValue": "Tied-64th"
+                  "displayValue": "2"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
-                  "displayValue": "789",
-                  "rankDisplayValue": "Tied-228th"
+                  "displayValue": "34"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
-                  "displayValue": "386",
-                  "rankDisplayValue": "Tied-124th"
+                  "displayValue": "10"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
-                  "displayValue": "48.9",
-                  "rankDisplayValue": "54th"
+                  "displayValue": "29.4"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
-                  "displayValue": "77.0",
-                  "rankDisplayValue": "85th"
+                  "displayValue": "68.8"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
-                  "displayValue": "270",
-                  "rankDisplayValue": "Tied-210th"
+                  "displayValue": "16"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
-                  "displayValue": "208",
-                  "rankDisplayValue": "Tied-147th"
+                  "displayValue": "11"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
-                  "displayValue": "1094",
-                  "rankDisplayValue": "Tied-126th"
+                  "displayValue": "32"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "321",
-                  "rankDisplayValue": "Tied-203rd"
+                  "displayValue": "7"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
-                  "displayValue": "114",
-                  "rankDisplayValue": "Tied-172nd"
+                  "displayValue": "1"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
-                  "displayValue": "84.2",
-                  "rankDisplayValue": "59th"
+                  "displayValue": "32.0"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "18.2",
-                  "rankDisplayValue": "38th"
+                  "displayValue": "2.0"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "35.5",
-                  "rankDisplayValue": "158th"
-                }
-              ],
-              "records": [
-                {
-                  "name": "overall",
-                  "abbreviation": "Season",
-                  "type": "total",
-                  "summary": "9-4"
-                },
-                {
-                  "name": "Home",
-                  "abbreviation": "Home",
-                  "type": "home",
-                  "summary": "8-2"
-                },
-                {
-                  "name": "Road",
-                  "abbreviation": "AWAY",
-                  "type": "road",
-                  "summary": "1-0"
-                },
-                {
-                  "name": "vs. Conf.",
-                  "abbreviation": "VS CONF",
-                  "type": "vsconf",
-                  "summary": "0-1"
+                  "displayValue": "14.3"
                 }
               ],
               "leaders": [
                 {
-                  "name": "pointsPerGame",
-                  "displayName": "Points Per Game",
-                  "shortDisplayName": "PPG",
-                  "abbreviation": "PTS",
+                  "name": "points",
+                  "displayName": "Points",
+                  "shortDisplayName": "Pts",
+                  "abbreviation": "Pts",
                   "leaders": [
                     {
-                      "displayValue": "17.2",
-                      "value": 17.153846740722656,
+                      "displayValue": "11",
+                      "value": 11.0,
                       "athlete": {
                         "id": "4684270",
                         "fullName": "Jaland Lowe",
@@ -331230,14 +331236,14 @@
                   ]
                 },
                 {
-                  "name": "reboundsPerGame",
-                  "displayName": "Rebounds Per Game",
-                  "shortDisplayName": "RPG",
-                  "abbreviation": "REB",
+                  "name": "rebounds",
+                  "displayName": "Rebounds",
+                  "shortDisplayName": "Reb",
+                  "abbreviation": "Reb",
                   "leaders": [
                     {
-                      "displayValue": "6.8",
-                      "value": 6.769230842590332,
+                      "displayValue": "5",
+                      "value": 5.0,
                       "athlete": {
                         "id": "5105641",
                         "fullName": "Vince Iwuchukwu",
@@ -331270,14 +331276,54 @@
                   ]
                 },
                 {
-                  "name": "assistsPerGame",
-                  "displayName": "Assists Per Game",
-                  "shortDisplayName": "APG",
-                  "abbreviation": "AST",
+                  "name": "assists",
+                  "displayName": "Assists",
+                  "shortDisplayName": "Ast",
+                  "abbreviation": "Ast",
                   "leaders": [
                     {
-                      "displayValue": "7.3",
-                      "value": 7.307692527770996,
+                      "displayValue": "1",
+                      "value": 1.0,
+                      "athlete": {
+                        "id": "4872739",
+                        "fullName": "Elmarko Jackson",
+                        "displayName": "Elmarko Jackson",
+                        "shortName": "E. Jackson",
+                        "links": [
+                          {
+                            "rel": [
+                              "playercard",
+                              "desktop",
+                              "athlete"
+                            ],
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/4872739/elmarko-jackson"
+                          }
+                        ],
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4872739.png",
+                        "jersey": "9",
+                        "position": {
+                          "abbreviation": "G"
+                        },
+                        "team": {
+                          "id": "46"
+                        },
+                        "active": true
+                      },
+                      "team": {
+                        "id": "46"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "rating",
+                  "displayName": "Rating",
+                  "shortDisplayName": "RAT",
+                  "abbreviation": "RAT",
+                  "leaders": [
+                    {
+                      "displayValue": "11 PTS",
+                      "value": 9.399999618530273,
                       "athlete": {
                         "id": "4684270",
                         "fullName": "Jaland Lowe",
@@ -331309,22 +331355,70 @@
                     }
                   ]
                 }
+              ],
+              "curatedRank": {
+                "current": 99
+              },
+              "records": [
+                {
+                  "name": "overall",
+                  "abbreviation": "Season",
+                  "type": "total",
+                  "summary": "9-4"
+                },
+                {
+                  "name": "Home",
+                  "abbreviation": "Home",
+                  "type": "home",
+                  "summary": "8-2"
+                },
+                {
+                  "name": "Road",
+                  "abbreviation": "AWAY",
+                  "type": "road",
+                  "summary": "1-0"
+                },
+                {
+                  "name": "vs. Conf.",
+                  "abbreviation": "VS CONF",
+                  "type": "vsconf",
+                  "summary": "0-1"
+                }
               ]
             }
           ],
           "notes": [],
+          "situation": {
+            "lastPlay": {
+              "id": "401920578123488645",
+              "type": {
+                "id": "587",
+                "text": "Defensive Rebound"
+              },
+              "text": "Georgetown Defensive Rebound.",
+              "scoreValue": 0,
+              "team": {
+                "id": "46"
+              },
+              "probability": {
+                "tiePercentage": 0.0,
+                "homeWinPercentage": 0.999,
+                "awayWinPercentage": 0.0010000000000000009
+              }
+            }
+          },
           "status": {
-            "clock": 0.0,
-            "displayClock": "0:00",
-            "period": 0,
+            "clock": 794.0,
+            "displayClock": "13:14",
+            "period": 2,
             "type": {
-              "id": "1",
-              "name": "STATUS_SCHEDULED",
-              "state": "pre",
+              "id": "2",
+              "name": "STATUS_IN_PROGRESS",
+              "state": "in",
               "completed": false,
-              "description": "Scheduled",
-              "detail": "Wed, December 23rd at 3:00 PM EST",
-              "shortDetail": "12/23 - 3:00 PM EST"
+              "description": "In Progress",
+              "detail": "13:14 - 2nd Half",
+              "shortDetail": "13:14 - 2nd"
             }
           },
           "broadcasts": [
@@ -331346,20 +331440,6 @@
               "periods": 2
             }
           },
-          "tickets": [
-            {
-              "summary": "Tickets as low as $68",
-              "numberAvailable": 324,
-              "links": [
-                {
-                  "href": "https://www.vividseats.com/uconn-huskies-mens-basketball-tickets-gampel-pavilion-12-23-2026--sports-ncaa-basketball/production/7581921?wsUser=717"
-                },
-                {
-                  "href": "https://www.vividseats.com/xl-center-tickets/venue/710?wsUser=717"
-                }
-              ]
-            }
-          ],
           "startDate": "2026-12-23T20:00Z",
           "broadcast": "NBCSN",
           "geoBroadcasts": [
@@ -331379,306 +331459,6 @@
               "region": "us"
             }
           ],
-          "odds": [
-            {
-              "provider": {
-                "id": "100",
-                "name": "DraftKings",
-                "priority": 1,
-                "logos": [
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
-                    "rel": [
-                      "light"
-                    ]
-                  },
-                  {
-                    "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
-                    "rel": [
-                      "dark"
-                    ]
-                  }
-                ],
-                "displayName": "DraftKings"
-              },
-              "details": "CONN -13.5",
-              "overUnder": 145.5,
-              "spread": -13.5,
-              "awayTeamOdds": {
-                "favorite": false,
-                "underdog": true,
-                "team": {
-                  "id": "46",
-                  "uid": "s:40~l:41~t:46",
-                  "abbreviation": "GTWN",
-                  "name": "Hoyas",
-                  "displayName": "Georgetown Hoyas",
-                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png"
-                },
-                "favoriteAtOpen": false
-              },
-              "homeTeamOdds": {
-                "favorite": true,
-                "underdog": false,
-                "team": {
-                  "id": "41",
-                  "uid": "s:40~l:41~t:41",
-                  "abbreviation": "CONN",
-                  "name": "Huskies",
-                  "displayName": "UConn Huskies",
-                  "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png"
-                },
-                "favoriteAtOpen": true
-              },
-              "moneyline": {
-                "displayName": "Moneyline",
-                "shortDisplayName": "ML",
-                "home": {
-                  "close": {
-                    "odds": "-980",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "home",
-                        "desktop",
-                        "bets",
-                        "draftkings"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241324%3Foutcomes%3D0ML87793886_1",
-                      "text": "Home Bet",
-                      "shortText": "Home Bet",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "mens-college-basketball",
-                          "sport": "basketball",
-                          "gameId": 401920578,
-                          "betSide": "home",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "odds": "-1500"
-                  }
-                },
-                "away": {
-                  "close": {
-                    "odds": "+690",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "away",
-                        "desktop",
-                        "bets",
-                        "draftkings"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241324%3Foutcomes%3D0ML87793886_3",
-                      "text": "Away Bet",
-                      "shortText": "Away Bet",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "mens-college-basketball",
-                          "sport": "basketball",
-                          "gameId": 401920578,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "odds": "+980"
-                  }
-                }
-              },
-              "pointSpread": {
-                "displayName": "Spread",
-                "shortDisplayName": "Spread",
-                "home": {
-                  "close": {
-                    "line": "-13.5",
-                    "odds": "-105",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "homeSpread",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241324%3Foutcomes%3D0HC87793886N1350_1",
-                      "text": "Home Point Spread",
-                      "shortText": "Home Point Spread",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "mens-college-basketball",
-                          "sport": "basketball",
-                          "gameId": 401920578,
-                          "betSide": "none",
-                          "betType": "straight",
-                          "betDetails": "Spread:CONN-13.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "-14.5",
-                    "odds": "-105"
-                  }
-                },
-                "away": {
-                  "close": {
-                    "line": "+13.5",
-                    "odds": "-115",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "awaySpread",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241324%3Foutcomes%3D0HC87793886P1350_3",
-                      "text": "Away Point Spread",
-                      "shortText": "Away Point Spread",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "mens-college-basketball",
-                          "sport": "basketball",
-                          "gameId": 401920578,
-                          "betSide": "none",
-                          "betType": "straight",
-                          "betDetails": "Spread:GTWN+13.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "+14.5",
-                    "odds": "-115"
-                  }
-                }
-              },
-              "total": {
-                "displayName": "Total",
-                "shortDisplayName": "Total",
-                "over": {
-                  "close": {
-                    "line": "o145.5",
-                    "odds": "-110",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "over",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241324%3Foutcomes%3D0OU87793886O14550_1",
-                      "text": "Over Odds",
-                      "shortText": "Over Odds",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "mens-college-basketball",
-                          "sport": "basketball",
-                          "gameId": 401920578,
-                          "betSide": "over",
-                          "betType": "straight",
-                          "betDetails": "Over:145.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "o152.5",
-                    "odds": "-106"
-                  }
-                },
-                "under": {
-                  "close": {
-                    "line": "u145.5",
-                    "odds": "-110",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "under",
-                        "desktop",
-                        "bets"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241324%3Foutcomes%3D0OU87793886U14550_3",
-                      "text": "Under Odds",
-                      "shortText": "Under Odds",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "mens-college-basketball",
-                          "sport": "basketball",
-                          "gameId": 401920578,
-                          "betSide": "under",
-                          "betType": "straight",
-                          "betDetails": "Under:145.5"
-                        }
-                      }
-                    }
-                  },
-                  "open": {
-                    "line": "u152.5",
-                    "odds": "-114"
-                  }
-                }
-              },
-              "link": {
-                "language": "en-US",
-                "rel": [
-                  "game",
-                  "desktop",
-                  "bets"
-                ],
-                "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35241324",
-                "text": "See More Odds",
-                "shortText": "Game",
-                "isExternal": true,
-                "isPremium": false,
-                "tracking": {
-                  "campaign": "betting-integrations",
-                  "tags": {
-                    "league": "mens-college-basketball",
-                    "sport": "basketball",
-                    "gameId": 401920578,
-                    "betSide": "none",
-                    "betType": "straight"
-                  }
-                }
-              },
-              "header": {
-                "logo": {
-                  "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
-                  "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
-                  "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
-                  "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
-                },
-                "text": "Game Odds"
-              },
-              "footer": {
-                "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
-              }
-            }
-          ],
           "highlights": []
         }
       ],
@@ -331686,29 +331466,55 @@
         {
           "language": "en-US",
           "rel": [
-            "summary",
+            "live",
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920578/georgetown-uconn",
+          "href": "https://www.espn.com/mens-college-basketball/game?gameId=401920578",
           "text": "Gamecast",
           "shortText": "Gamecast",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "boxscore",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/boxscore/_/gameId/401920578",
+          "text": "Box Score",
+          "shortText": "Box Score",
+          "isExternal": false,
+          "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "pbp",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/playbyplay/_/gameId/401920578",
+          "text": "Play-by-Play",
+          "shortText": "Play-by-Play",
           "isExternal": false,
           "isPremium": false
         }
       ],
       "status": {
-        "clock": 0.0,
-        "displayClock": "0:00",
-        "period": 0,
+        "clock": 794.0,
+        "displayClock": "13:14",
+        "period": 2,
         "type": {
-          "id": "1",
-          "name": "STATUS_SCHEDULED",
-          "state": "pre",
+          "id": "2",
+          "name": "STATUS_IN_PROGRESS",
+          "state": "in",
           "completed": false,
-          "description": "Scheduled",
-          "detail": "Wed, December 23rd at 3:00 PM EST",
-          "shortDetail": "12/23 - 3:00 PM EST"
+          "description": "In Progress",
+          "detail": "13:14 - 2nd Half",
+          "shortDetail": "13:14 - 2nd"
         }
       }
     },
@@ -508711,6 +508517,116 @@
               "region": "us"
             }
           ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Nikola Kusturica scored 18 points while making 10 of 10 free throws and tied his career high with nine rebounds, and No. 10 UCLA routed UC Riverside 82-50 on Tuesday for its sixth straight win.",
+              "shortLinkText": "Kusturica scores 18 points as No. 10 UCLA routs UC Riverside 82-50 for a sixth straight win",
+              "video": [
+                {
+                  "id": 50862372,
+                  "source": "espn",
+                  "headline": "UC Riverside Highlanders vs. UCLA Bruins: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.jpg",
+                  "duration": 81,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NCAA Men's Basketball",
+                    "program": "NCAA Mens Basketball",
+                    "sportName": "basketball",
+                    "trackingId": "dm_20261222_NCB_uc_riverside_highlanders_vs_ucla_bruins_game_highlights",
+                    "trackingName": "NCB_One-Play (UC Riverside Highlanders vs. UCLA Bruins: Game Highlights) 2026/12/22 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/5b9067f1-525d-4bb7-b551-706e41319720"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50862372"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/5b9067f1-525d-4bb7-b551-706e41319720/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50862372/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50862372"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/5b9067f1-525d-4bb7-b551-706e41319720/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50862372/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/5b9067f1-525d-4bb7-b551-706e41319720/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50862372/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/5b9067f1-525d-4bb7-b551-706e41319720/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50862372&videoDSI=df0a0a555cf46"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50862372/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50862372/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=df0a0a555cf46"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
           "highlights": [
             {
               "id": 50862372,
@@ -508824,116 +508740,6 @@
                 "trackingId": "dm_20261222_NCB_uc_riverside_highlanders_vs_ucla_bruins_game_highlights",
                 "trackingName": "NCB_One-Play (UC Riverside Highlanders vs. UCLA Bruins: Game Highlights) 2026/12/22 ESHEET"
               }
-            }
-          ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— Nikola Kusturica scored 18 points while making 10 of 10 free throws and tied his career high with nine rebounds, and No. 10 UCLA routed UC Riverside 82-50 on Tuesday for its sixth straight win.",
-              "shortLinkText": "Kusturica scores 18 points as No. 10 UCLA routs UC Riverside 82-50 for a sixth straight win",
-              "video": [
-                {
-                  "id": 50862372,
-                  "source": "espn",
-                  "headline": "UC Riverside Highlanders vs. UCLA Bruins: Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.jpg",
-                  "duration": 81,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NCAA Men's Basketball",
-                    "program": "NCAA Mens Basketball",
-                    "sportName": "basketball",
-                    "trackingId": "dm_20261222_NCB_uc_riverside_highlanders_vs_ucla_bruins_game_highlights",
-                    "trackingName": "NCB_One-Play (UC Riverside Highlanders vs. UCLA Bruins: Game Highlights) 2026/12/22 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/5b9067f1-525d-4bb7-b551-706e41319720"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50862372"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/5b9067f1-525d-4bb7-b551-706e41319720/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50862372/game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50862372"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/5b9067f1-525d-4bb7-b551-706e41319720/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50862372/game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/5b9067f1-525d-4bb7-b551-706e41319720/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50862372/game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/5b9067f1-525d-4bb7-b551-706e41319720/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce/2a70e436-ddf2-4fe8-8c49-5ba9019f73ce.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50862372&videoDSI=df0a0a555cf46"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50862372/game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50862372/game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=df0a0a555cf46"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
             }
           ]
         }
