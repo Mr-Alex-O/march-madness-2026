@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-24T01:47:22Z",
+  "ts": "2026-12-24T07:57:24Z",
   "events": [
     {
       "id": "401856478",
@@ -329451,7 +329451,7 @@
           "id": "401920577",
           "uid": "s:40~l:41~e:401920577~c:401920577",
           "date": "2026-12-24T01:00Z",
-          "attendance": 0,
+          "attendance": 11153,
           "type": {
             "id": "1",
             "abbreviation": "STD"
@@ -329477,6 +329477,7 @@
               "type": "team",
               "order": 0,
               "homeAway": "home",
+              "winner": false,
               "team": {
                 "id": "2550",
                 "uid": "s:40~l:41~t:2550",
@@ -329577,89 +329578,94 @@
                 "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2550.png",
                 "conferenceId": "4"
               },
-              "score": "23",
+              "score": "68",
               "linescores": [
                 {
-                  "value": 23.0,
-                  "displayValue": "23",
+                  "value": 32.0,
+                  "displayValue": "32",
                   "period": 1
+                },
+                {
+                  "value": 36.0,
+                  "displayValue": "36",
+                  "period": 2
                 }
               ],
               "statistics": [
                 {
                   "name": "rebounds",
                   "abbreviation": "REB",
-                  "displayValue": "13"
+                  "displayValue": "38"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
-                  "displayValue": "13.0"
+                  "displayValue": "38.0"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "1"
+                  "displayValue": "6"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
-                  "displayValue": "25"
+                  "displayValue": "60"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
-                  "displayValue": "10"
+                  "displayValue": "22"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
-                  "displayValue": "40.0"
+                  "displayValue": "36.7"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
-                  "displayValue": "100.0"
+                  "displayValue": "82.6"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
-                  "displayValue": "2"
+                  "displayValue": "23"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
-                  "displayValue": "2"
+                  "displayValue": "19"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
-                  "displayValue": "23"
+                  "displayValue": "68"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "10"
+                  "displayValue": "23"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
-                  "displayValue": "1"
+                  "displayValue": "5"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
-                  "displayValue": "23.0"
+                  "displayValue": "68.0"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "1.0"
+                  "displayValue": "6.0"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "10.0"
+                  "displayValue": "21.7"
                 }
               ],
               "leaders": [
@@ -329670,13 +329676,13 @@
                   "abbreviation": "Pts",
                   "leaders": [
                     {
-                      "displayValue": "6",
-                      "value": 6.0,
+                      "displayValue": "14",
+                      "value": 14.0,
                       "athlete": {
-                        "id": "5102799",
-                        "fullName": "Mayar Wol",
-                        "displayName": "Mayar Wol",
-                        "shortName": "M. Wol",
+                        "id": "5106288",
+                        "fullName": "Elijah Fisher",
+                        "displayName": "Elijah Fisher",
+                        "shortName": "E. Fisher",
                         "links": [
                           {
                             "rel": [
@@ -329684,13 +329690,13 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5102799/mayar-wol"
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5106288/elijah-fisher"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5102799.png",
-                        "jersey": "15",
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5106288.png",
+                        "jersey": "21",
                         "position": {
-                          "abbreviation": "F"
+                          "abbreviation": "G"
                         },
                         "team": {
                           "id": "2550"
@@ -329710,8 +329716,8 @@
                   "abbreviation": "Reb",
                   "leaders": [
                     {
-                      "displayValue": "3",
-                      "value": 3.0,
+                      "displayValue": "12",
+                      "value": 12.0,
                       "athlete": {
                         "id": "5107148",
                         "fullName": "Roddie Anderson III",
@@ -329750,13 +329756,13 @@
                   "abbreviation": "Ast",
                   "leaders": [
                     {
-                      "displayValue": "1",
-                      "value": 1.0,
+                      "displayValue": "2",
+                      "value": 2.0,
                       "athlete": {
-                        "id": "5238170",
-                        "fullName": "Trey Parker",
-                        "displayName": "Trey Parker",
-                        "shortName": "T. Parker",
+                        "id": "5311835",
+                        "fullName": "Mihailo Petrovic",
+                        "displayName": "Mihailo Petrovic",
+                        "shortName": "M. Petrovic",
                         "links": [
                           {
                             "rel": [
@@ -329764,11 +329770,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5238170/trey-parker"
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5311835/mihailo-petrovic"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5238170.png",
-                        "jersey": "1",
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5311835.png",
+                        "jersey": "17",
                         "position": {
                           "abbreviation": "G"
                         },
@@ -329790,8 +329796,8 @@
                   "abbreviation": "RAT",
                   "leaders": [
                     {
-                      "displayValue": "6 PTS",
-                      "value": 10.899999618530273,
+                      "displayValue": "14 PTS, 6 REB, 3 STL",
+                      "value": 24.5,
                       "athlete": {
                         "id": "5106288",
                         "fullName": "Elijah Fisher",
@@ -329830,27 +329836,24 @@
               "records": [
                 {
                   "name": "overall",
-                  "abbreviation": "Season",
+                  "abbreviation": "Game",
                   "type": "total",
-                  "summary": "12-1"
+                  "summary": "12-2"
                 },
                 {
                   "name": "Home",
-                  "abbreviation": "Home",
                   "type": "home",
-                  "summary": "7-0"
+                  "summary": "7-1"
                 },
                 {
                   "name": "Road",
-                  "abbreviation": "AWAY",
                   "type": "road",
                   "summary": "2-1"
                 },
                 {
                   "name": "vs. Conf.",
-                  "abbreviation": "VS CONF",
                   "type": "vsconf",
-                  "summary": "1-0"
+                  "summary": "1-1"
                 }
               ]
             },
@@ -329860,6 +329863,7 @@
               "type": "team",
               "order": 1,
               "homeAway": "away",
+              "winner": true,
               "team": {
                 "id": "2599",
                 "uid": "s:40~l:41~t:2599",
@@ -329960,89 +329964,94 @@
                 "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/2599.png",
                 "conferenceId": "4"
               },
-              "score": "35",
+              "score": "75",
               "linescores": [
                 {
-                  "value": 35.0,
-                  "displayValue": "35",
+                  "value": 47.0,
+                  "displayValue": "47",
                   "period": 1
+                },
+                {
+                  "value": 28.0,
+                  "displayValue": "28",
+                  "period": 2
                 }
               ],
               "statistics": [
                 {
                   "name": "rebounds",
                   "abbreviation": "REB",
-                  "displayValue": "11"
+                  "displayValue": "34"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
-                  "displayValue": "11.0"
+                  "displayValue": "34.0"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "4"
+                  "displayValue": "11"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
-                  "displayValue": "18"
+                  "displayValue": "47"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
-                  "displayValue": "10"
+                  "displayValue": "23"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
-                  "displayValue": "55.6"
+                  "displayValue": "48.9"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
-                  "displayValue": "90.9"
+                  "displayValue": "67.6"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
-                  "displayValue": "11"
+                  "displayValue": "34"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
-                  "displayValue": "10"
+                  "displayValue": "23"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
-                  "displayValue": "35"
+                  "displayValue": "75"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "10"
+                  "displayValue": "16"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
-                  "displayValue": "5"
+                  "displayValue": "6"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
-                  "displayValue": "35.0"
+                  "displayValue": "75.0"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "4.0"
+                  "displayValue": "11.0"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "50.0"
+                  "displayValue": "37.5"
                 }
               ],
               "leaders": [
@@ -330053,8 +330062,8 @@
                   "abbreviation": "Pts",
                   "leaders": [
                     {
-                      "displayValue": "21",
-                      "value": 21.0,
+                      "displayValue": "39",
+                      "value": 39.0,
                       "athlete": {
                         "id": "5075625",
                         "fullName": "Keyshawn Hall",
@@ -330093,8 +330102,8 @@
                   "abbreviation": "Reb",
                   "leaders": [
                     {
-                      "displayValue": "5",
-                      "value": 5.0,
+                      "displayValue": "10",
+                      "value": 10.0,
                       "athlete": {
                         "id": "5075625",
                         "fullName": "Keyshawn Hall",
@@ -330133,13 +330142,13 @@
                   "abbreviation": "Ast",
                   "leaders": [
                     {
-                      "displayValue": "1",
-                      "value": 1.0,
+                      "displayValue": "8",
+                      "value": 8.0,
                       "athlete": {
-                        "id": "5075625",
-                        "fullName": "Keyshawn Hall",
-                        "displayName": "Keyshawn Hall",
-                        "shortName": "K. Hall",
+                        "id": "5214635",
+                        "fullName": "Quinn Ellis",
+                        "displayName": "Quinn Ellis",
+                        "shortName": "Q. Ellis",
                         "links": [
                           {
                             "rel": [
@@ -330147,13 +330156,13 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5075625/keyshawn-hall"
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5214635/quinn-ellis"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5075625.png",
-                        "jersey": "7",
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5214635.png",
+                        "jersey": "4",
                         "position": {
-                          "abbreviation": "F"
+                          "abbreviation": "G"
                         },
                         "team": {
                           "id": "2599"
@@ -330173,8 +330182,8 @@
                   "abbreviation": "RAT",
                   "leaders": [
                     {
-                      "displayValue": "21 PTS",
-                      "value": 32.849998474121094,
+                      "displayValue": "39 PTS, 10 REB",
+                      "value": 57.25,
                       "athlete": {
                         "id": "5075625",
                         "fullName": "Keyshawn Hall",
@@ -330213,87 +330222,41 @@
               "records": [
                 {
                   "name": "overall",
-                  "abbreviation": "Season",
+                  "abbreviation": "Game",
                   "type": "total",
-                  "summary": "11-2"
+                  "summary": "12-2"
                 },
                 {
                   "name": "Home",
-                  "abbreviation": "Home",
                   "type": "home",
                   "summary": "9-0"
                 },
                 {
                   "name": "Road",
-                  "abbreviation": "AWAY",
                   "type": "road",
-                  "summary": "0-0"
+                  "summary": "1-0"
                 },
                 {
                   "name": "vs. Conf.",
-                  "abbreviation": "VS CONF",
                   "type": "vsconf",
-                  "summary": "1-0"
+                  "summary": "2-0"
                 }
               ]
             }
           ],
           "notes": [],
-          "situation": {
-            "lastPlay": {
-              "id": "401920577123491699",
-              "type": {
-                "id": "607",
-                "text": "Steal"
-              },
-              "text": "Tounde Yessoufou Steal.",
-              "scoreValue": 0,
-              "team": {
-                "id": "2599"
-              },
-              "probability": {
-                "tiePercentage": 0.0,
-                "homeWinPercentage": 0.118,
-                "awayWinPercentage": 0.882
-              },
-              "athletesInvolved": [
-                {
-                  "id": "5095152",
-                  "fullName": "Tounde Yessoufou",
-                  "displayName": "Tounde Yessoufou",
-                  "shortName": "T. Yessoufou",
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5095152/tounde-yessoufou"
-                    }
-                  ],
-                  "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5095152.png",
-                  "jersey": "24",
-                  "position": "G",
-                  "team": {
-                    "id": "2599"
-                  }
-                }
-              ]
-            }
-          },
           "status": {
-            "clock": 229.0,
-            "displayClock": "3:49",
-            "period": 1,
+            "clock": 0.0,
+            "displayClock": "0:00",
+            "period": 2,
             "type": {
-              "id": "2",
-              "name": "STATUS_IN_PROGRESS",
-              "state": "in",
-              "completed": false,
-              "description": "In Progress",
-              "detail": "3:49 - 1st Half",
-              "shortDetail": "3:49 - 1st"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             }
           },
           "broadcasts": [
@@ -330334,18 +330297,25 @@
               "region": "us"
             }
           ],
-          "highlights": []
+          "highlights": [],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Keyshawn Hall had 39 points and 10 rebounds and No. 14 St. John’s held off Seton Hall 75-68 on Wednesday night at Prudential Center.",
+              "shortLinkText": "Keyshawn Hall has 39 points and 10 rebounds to help No. 14 St. John’s beat Seton Hall"
+            }
+          ]
         }
       ],
       "links": [
         {
           "language": "en-US",
           "rel": [
-            "live",
+            "summary",
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/mens-college-basketball/game?gameId=401920577",
+          "href": "https://www.espn.com/mens-college-basketball/game/_/gameId/401920577/st-johns-seton-hall",
           "text": "Gamecast",
           "shortText": "Gamecast",
           "isExternal": false,
@@ -330376,20 +330346,33 @@
           "shortText": "Play-by-Play",
           "isExternal": false,
           "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/recap?gameId=401920577",
+          "text": "Recap",
+          "shortText": "Recap",
+          "isExternal": false,
+          "isPremium": false
         }
       ],
       "status": {
-        "clock": 229.0,
-        "displayClock": "3:49",
-        "period": 1,
+        "clock": 0.0,
+        "displayClock": "0:00",
+        "period": 2,
         "type": {
-          "id": "2",
-          "name": "STATUS_IN_PROGRESS",
-          "state": "in",
-          "completed": false,
-          "description": "In Progress",
-          "detail": "3:49 - 1st Half",
-          "shortDetail": "3:49 - 1st"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
       }
     },
@@ -330418,7 +330401,7 @@
           "neutralSite": false,
           "conferenceCompetition": true,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "64",
             "fullName": "PeoplesBank Arena",
@@ -523851,116 +523834,6 @@
               "region": "us"
             }
           ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— KJ Lewis scored a season-high 22 points, making four 3-pointers, and No. 15 Southern California defeated Western Michigan 82-62 on Tuesday night for its sixth straight victory.",
-              "shortLinkText": "Short-handed No. 15 USC rolls past Western Michigan 82-62 for 6th straight win",
-              "video": [
-                {
-                  "id": 50865013,
-                  "source": "espn",
-                  "headline": "Western Michigan Broncos vs. USC Trojans: Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.jpg",
-                  "duration": 82,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NCAA Men's Basketball",
-                    "program": "Big Ten Network",
-                    "sportName": "basketball",
-                    "trackingId": "dm_20261223_NCB_western_michigan_broncos_vs_usc_trojans_game_highlights",
-                    "trackingName": "NCB_One-Play (Western Michigan Broncos vs. USC Trojans: Game Highlights) 2026/12/23 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/835febc1-d0cc-43ba-a61e-e6bb1b895c49"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50865013"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/835febc1-d0cc-43ba-a61e-e6bb1b895c49/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50865013/game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50865013"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/835febc1-d0cc-43ba-a61e-e6bb1b895c49/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50865013/game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/835febc1-d0cc-43ba-a61e-e6bb1b895c49/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50865013/game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/835febc1-d0cc-43ba-a61e-e6bb1b895c49/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50865013&videoDSI=2af94deca1e33"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50865013/game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50865013/game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=2af94deca1e33"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ],
           "highlights": [
             {
               "id": 50865013,
@@ -524077,6 +523950,116 @@
                 "trackingId": "dm_20261223_NCB_western_michigan_broncos_vs_usc_trojans_game_highlights",
                 "trackingName": "NCB_One-Play (Western Michigan Broncos vs. USC Trojans: Game Highlights) 2026/12/23 ESHEET"
               }
+            }
+          ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— KJ Lewis scored a season-high 22 points, making four 3-pointers, and No. 15 Southern California defeated Western Michigan 82-62 on Tuesday night for its sixth straight victory.",
+              "shortLinkText": "Short-handed No. 15 USC rolls past Western Michigan 82-62 for 6th straight win",
+              "video": [
+                {
+                  "id": 50865013,
+                  "source": "espn",
+                  "headline": "Western Michigan Broncos vs. USC Trojans: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.jpg",
+                  "duration": 82,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NCAA Men's Basketball",
+                    "program": "Big Ten Network",
+                    "sportName": "basketball",
+                    "trackingId": "dm_20261223_NCB_western_michigan_broncos_vs_usc_trojans_game_highlights",
+                    "trackingName": "NCB_One-Play (Western Michigan Broncos vs. USC Trojans: Game Highlights) 2026/12/23 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/835febc1-d0cc-43ba-a61e-e6bb1b895c49"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50865013"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/835febc1-d0cc-43ba-a61e-e6bb1b895c49/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50865013/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50865013"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/835febc1-d0cc-43ba-a61e-e6bb1b895c49/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50865013/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/835febc1-d0cc-43ba-a61e-e6bb1b895c49/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50865013/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/835febc1-d0cc-43ba-a61e-e6bb1b895c49/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1223/587e9013-65b9-41eb-85a6-e1a02dfe9387/587e9013-65b9-41eb-85a6-e1a02dfe9387.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50865013&videoDSI=2af94deca1e33"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50865013/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50865013/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=2af94deca1e33"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
             }
           ]
         }
