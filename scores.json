@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-30T04:40:18Z",
+  "ts": "2026-12-30T12:22:08Z",
   "events": [
     {
       "id": "401856478",
@@ -94216,7 +94216,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "360",
             "fullName": "Tower Hill Arena",
@@ -109184,7 +109184,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "2044",
             "fullName": "Food City Center",
@@ -124151,7 +124151,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "7317",
             "fullName": "Moody Center",
@@ -161754,7 +161754,7 @@
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "22"
+                  "displayValue": "23"
                 },
                 {
                   "name": "fieldGoalsAttempted",
@@ -161809,7 +161809,7 @@
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "22.0"
+                  "displayValue": "23.0"
                 },
                 {
                   "name": "threePointFieldGoalPct",
@@ -162130,12 +162130,12 @@
                 {
                   "name": "rebounds",
                   "abbreviation": "REB",
-                  "displayValue": "41"
+                  "displayValue": "40"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
-                  "displayValue": "41.0"
+                  "displayValue": "40.0"
                 },
                 {
                   "name": "assists",
@@ -162145,7 +162145,7 @@
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
-                  "displayValue": "68"
+                  "displayValue": "67"
                 },
                 {
                   "name": "fieldGoalsMade",
@@ -162155,7 +162155,7 @@
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
-                  "displayValue": "36.8"
+                  "displayValue": "37.3"
                 },
                 {
                   "name": "freeThrowPct",
@@ -162180,7 +162180,7 @@
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "20"
+                  "displayValue": "19"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
@@ -162200,7 +162200,7 @@
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "15.0"
+                  "displayValue": "15.8"
                 }
               ],
               "leaders": [
@@ -179018,7 +179018,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "2171",
             "fullName": "Allen Fieldhouse",
@@ -179851,6 +179851,116 @@
               "region": "us"
             }
           ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Tre White and Tyran Stokes scored 14 points apiece to lead five Jayhawks in double figures, and No. 12 Kansas tuned up for the start of Big 12 play with a 93-58 blowout of LSU New Orleans on Tuesday night.",
+              "shortLinkText": "No. 12 Kansas routs LSU New Orleans 93-58 to tune up for Big 12 opener against No. 22 West Virginia",
+              "video": [
+                {
+                  "id": 50916001,
+                  "source": "espn",
+                  "headline": "LSU New Orleans Privateers vs. Kansas Jayhawks: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.jpg",
+                  "duration": 84,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NCAA Men's Basketball",
+                    "program": "ESPN2",
+                    "sportName": "basketball",
+                    "trackingId": "dm_20261230_NCB_lsu_new_orleans_privateers_vs_kansas_jayhawks_game_highlights",
+                    "trackingName": "NCB_One-Play (LSU New Orleans Privateers vs. Kansas Jayhawks: Game Highlights) 2026/12/30 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/d8f47a9a-c6b0-43e0-b2a4-4a32c15a8af6"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50916001"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d8f47a9a-c6b0-43e0-b2a4-4a32c15a8af6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50916001/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50916001"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d8f47a9a-c6b0-43e0-b2a4-4a32c15a8af6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50916001/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d8f47a9a-c6b0-43e0-b2a4-4a32c15a8af6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50916001/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/d8f47a9a-c6b0-43e0-b2a4-4a32c15a8af6/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50916001&videoDSI=1e36700fdb548"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50916001/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50916001/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=1e36700fdb548"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
           "highlights": [
             {
               "id": 50916001,
@@ -179967,116 +180077,6 @@
                 "trackingId": "dm_20261230_NCB_lsu_new_orleans_privateers_vs_kansas_jayhawks_game_highlights",
                 "trackingName": "NCB_One-Play (LSU New Orleans Privateers vs. Kansas Jayhawks: Game Highlights) 2026/12/30 ESHEET"
               }
-            }
-          ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— Tre White and Tyran Stokes scored 14 points apiece to lead five Jayhawks in double figures, and No. 12 Kansas tuned up for the start of Big 12 play with a 93-58 blowout of LSU New Orleans on Tuesday night.",
-              "shortLinkText": "No. 12 Kansas routs LSU New Orleans 93-58 to tune up for Big 12 opener against No. 22 West Virginia",
-              "video": [
-                {
-                  "id": 50916001,
-                  "source": "espn",
-                  "headline": "LSU New Orleans Privateers vs. Kansas Jayhawks: Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.jpg",
-                  "duration": 84,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NCAA Men's Basketball",
-                    "program": "ESPN2",
-                    "sportName": "basketball",
-                    "trackingId": "dm_20261230_NCB_lsu_new_orleans_privateers_vs_kansas_jayhawks_game_highlights",
-                    "trackingName": "NCB_One-Play (LSU New Orleans Privateers vs. Kansas Jayhawks: Game Highlights) 2026/12/30 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/d8f47a9a-c6b0-43e0-b2a4-4a32c15a8af6"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50916001"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d8f47a9a-c6b0-43e0-b2a4-4a32c15a8af6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50916001/game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50916001"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d8f47a9a-c6b0-43e0-b2a4-4a32c15a8af6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50916001/game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/d8f47a9a-c6b0-43e0-b2a4-4a32c15a8af6/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50916001/game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/d8f47a9a-c6b0-43e0-b2a4-4a32c15a8af6/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/a8bfa13d-828d-42e4-aa7b-894837e80783/a8bfa13d-828d-42e4-aa7b-894837e80783.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50916001&videoDSI=1e36700fdb548"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50916001/game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50916001/game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=1e36700fdb548"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
             }
           ]
         }
@@ -212202,7 +212202,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "2127",
             "fullName": "State Farm Center",
@@ -213033,6 +213033,116 @@
               "region": "us"
             }
           ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Quentin Coleman scored 24 points, 20 in the second half, and pulled down 12 rebounds Tuesday to lead No. 1 Illinois to a 99-76 victory over Seattle on Tuesday night.",
+              "shortLinkText": "Quentin Coleman scores 24 points, No. 1 Illinois sinks Seattle 99-76 for 10th straight win",
+              "video": [
+                {
+                  "id": 50915678,
+                  "source": "espn",
+                  "headline": "Seattle U Redhawks vs. Illinois Fighting Illini: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.jpg",
+                  "duration": 83,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NCAA Men's Basketball",
+                    "program": "NCAA Mens Basketball",
+                    "sportName": "basketball",
+                    "trackingId": "dm_20261230_NCB_seattle_u_redhawks_vs_illinois_fighting_illini_game_highlights",
+                    "trackingName": "NCB_One-Play (Seattle U Redhawks vs. Illinois Fighting Illini: Game Highlights) 2026/12/30 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/3c061317-cd01-4429-bfe0-ece7305e8320"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50915678"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/3c061317-cd01-4429-bfe0-ece7305e8320/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50915678/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50915678"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/3c061317-cd01-4429-bfe0-ece7305e8320/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50915678/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/3c061317-cd01-4429-bfe0-ece7305e8320/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50915678/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/3c061317-cd01-4429-bfe0-ece7305e8320/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50915678&videoDSI=8229f7b06473a"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50915678/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50915678/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=8229f7b06473a"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
           "highlights": [
             {
               "id": 50915678,
@@ -213149,116 +213259,6 @@
                 "trackingId": "dm_20261230_NCB_seattle_u_redhawks_vs_illinois_fighting_illini_game_highlights",
                 "trackingName": "NCB_One-Play (Seattle U Redhawks vs. Illinois Fighting Illini: Game Highlights) 2026/12/30 ESHEET"
               }
-            }
-          ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— Quentin Coleman scored 24 points, 20 in the second half, and pulled down 12 rebounds Tuesday to lead No. 1 Illinois to a 99-76 victory over Seattle on Tuesday night.",
-              "shortLinkText": "Quentin Coleman scores 24 points, No. 1 Illinois sinks Seattle 99-76 for 10th straight win",
-              "video": [
-                {
-                  "id": 50915678,
-                  "source": "espn",
-                  "headline": "Seattle U Redhawks vs. Illinois Fighting Illini: Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.jpg",
-                  "duration": 83,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NCAA Men's Basketball",
-                    "program": "NCAA Mens Basketball",
-                    "sportName": "basketball",
-                    "trackingId": "dm_20261230_NCB_seattle_u_redhawks_vs_illinois_fighting_illini_game_highlights",
-                    "trackingName": "NCB_One-Play (Seattle U Redhawks vs. Illinois Fighting Illini: Game Highlights) 2026/12/30 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/3c061317-cd01-4429-bfe0-ece7305e8320"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50915678"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/3c061317-cd01-4429-bfe0-ece7305e8320/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50915678/game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50915678"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/3c061317-cd01-4429-bfe0-ece7305e8320/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50915678/game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/3c061317-cd01-4429-bfe0-ece7305e8320/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50915678/game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/3c061317-cd01-4429-bfe0-ece7305e8320/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1230/01bcc16d-90e1-47a5-8274-e975a9451ec0/01bcc16d-90e1-47a5-8274-e975a9451ec0.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50915678&videoDSI=8229f7b06473a"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50915678/game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50915678/game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=8229f7b06473a"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
             }
           ]
         }
@@ -241362,7 +241362,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "2128",
             "fullName": "Dee Glen Smith Spectrum",
@@ -257168,7 +257168,7 @@
           "neutralSite": false,
           "conferenceCompetition": true,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "1985",
             "fullName": "Watsco Center",
@@ -257891,7 +257891,7 @@
                   "leaders": [
                     {
                       "displayValue": "23 PTS",
-                      "value": 31.899999618530273,
+                      "value": 31.100000381469727,
                       "athlete": {
                         "id": "4873151",
                         "fullName": "Paul McNeil Jr.",
@@ -259615,31 +259615,31 @@
                   "name": "rebounds",
                   "abbreviation": "REB",
                   "displayValue": "538",
-                  "rankDisplayValue": "Tied-230th"
+                  "rankDisplayValue": "Tied-284th"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
                   "displayValue": "38.4",
-                  "rankDisplayValue": "Tied-118th"
+                  "rankDisplayValue": "Tied-120th"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
                   "displayValue": "213",
-                  "rankDisplayValue": "Tied-152nd"
+                  "rankDisplayValue": "Tied-173rd"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "853",
-                  "rankDisplayValue": "Tied-122nd"
+                  "rankDisplayValue": "Tied-162nd"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "380",
-                  "rankDisplayValue": "Tied-157th"
+                  "rankDisplayValue": "Tied-193rd"
                 },
                 {
                   "name": "fieldGoalPct",
@@ -259651,43 +259651,43 @@
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
                   "displayValue": "69.6",
-                  "rankDisplayValue": "Tied-361st"
+                  "rankDisplayValue": "Tied-368th"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
                   "displayValue": "368",
-                  "rankDisplayValue": "Tied-30th"
+                  "rankDisplayValue": "39th"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
                   "displayValue": "256",
-                  "rankDisplayValue": "46th"
+                  "rankDisplayValue": "Tied-57th"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "1140",
-                  "rankDisplayValue": "Tied-104th"
+                  "rankDisplayValue": "Tied-129th"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
                   "displayValue": "346",
-                  "rankDisplayValue": "Tied-153rd"
+                  "rankDisplayValue": "177th"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "124",
-                  "rankDisplayValue": "Tied-111th"
+                  "rankDisplayValue": "Tied-131st"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
                   "displayValue": "81.4",
-                  "rankDisplayValue": "124th"
+                  "rankDisplayValue": "122nd"
                 },
                 {
                   "name": "avgAssists",
@@ -259699,7 +259699,7 @@
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
                   "displayValue": "35.8",
-                  "rankDisplayValue": "146th"
+                  "rankDisplayValue": "147th"
                 }
               ],
               "records": [
@@ -259966,7 +259966,7 @@
                   "name": "rebounds",
                   "abbreviation": "REB",
                   "displayValue": "551",
-                  "rankDisplayValue": "Tied-177th"
+                  "rankDisplayValue": "Tied-231st"
                 },
                 {
                   "name": "avgRebounds",
@@ -259978,19 +259978,19 @@
                   "name": "assists",
                   "abbreviation": "AST",
                   "displayValue": "213",
-                  "rankDisplayValue": "Tied-152nd"
+                  "rankDisplayValue": "Tied-173rd"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "746",
-                  "rankDisplayValue": "Tied-314th"
+                  "rankDisplayValue": "Tied-339th"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "345",
-                  "rankDisplayValue": "Tied-263rd"
+                  "rankDisplayValue": "Tied-294th"
                 },
                 {
                   "name": "fieldGoalPct",
@@ -260002,37 +260002,37 @@
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
                   "displayValue": "73.4",
-                  "rankDisplayValue": "192nd"
+                  "rankDisplayValue": "195th"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
                   "displayValue": "364",
-                  "rankDisplayValue": "Tied-36th"
+                  "rankDisplayValue": "Tied-48th"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
                   "displayValue": "267",
-                  "rankDisplayValue": "Tied-31st"
+                  "rankDisplayValue": "Tied-38th"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "1066",
-                  "rankDisplayValue": "Tied-182nd"
+                  "rankDisplayValue": "Tied-218th"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
                   "displayValue": "342",
-                  "rankDisplayValue": "Tied-165th"
+                  "rankDisplayValue": "Tied-185th"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "109",
-                  "rankDisplayValue": "Tied-210th"
+                  "rankDisplayValue": "Tied-229th"
                 },
                 {
                   "name": "avgPoints",
@@ -260044,13 +260044,13 @@
                   "name": "avgAssists",
                   "abbreviation": "AST",
                   "displayValue": "16.4",
-                  "rankDisplayValue": "Tied-111th"
+                  "rankDisplayValue": "116th"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
                   "displayValue": "31.9",
-                  "rankDisplayValue": "Tied-357th"
+                  "rankDisplayValue": "Tied-364th"
                 }
               ],
               "records": [
@@ -260240,7 +260240,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $82",
-              "numberAvailable": 947,
+              "numberAvailable": 624,
               "links": [
                 {
                   "href": "https://www.vividseats.com/georgia-tech-yellow-jackets-mens-basketball-tickets-mccamish-pavilion-10-3-2026--sports-ncaa-basketball/production/7180324?wsUser=717"
@@ -260327,7 +260327,7 @@
                 "shortDisplayName": "ML",
                 "home": {
                   "close": {
-                    "odds": "+1940",
+                    "odds": "+2100",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -260359,7 +260359,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "-4400",
+                    "odds": "-5300",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -345683,91 +345683,91 @@
                   "name": "rebounds",
                   "abbreviation": "REB",
                   "displayValue": "541",
-                  "rankDisplayValue": "Tied-232nd"
+                  "rankDisplayValue": "Tied-271st"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
                   "displayValue": "38.6",
-                  "rankDisplayValue": "Tied-105th"
+                  "rankDisplayValue": "Tied-108th"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
                   "displayValue": "223",
-                  "rankDisplayValue": "Tied-106th"
+                  "rankDisplayValue": "Tied-135th"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "888",
-                  "rankDisplayValue": "Tied-66th"
+                  "rankDisplayValue": "Tied-95th"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "376",
-                  "rankDisplayValue": "Tied-165th"
+                  "rankDisplayValue": "Tied-201st"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
                   "displayValue": "42.3",
-                  "rankDisplayValue": "336th"
+                  "rankDisplayValue": "339th"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
                   "displayValue": "68.9",
-                  "rankDisplayValue": "385th"
+                  "rankDisplayValue": "389th"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
                   "displayValue": "235",
-                  "rankDisplayValue": "Tied-307th"
+                  "rankDisplayValue": "Tied-317th"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
                   "displayValue": "162",
-                  "rankDisplayValue": "Tied-310th"
+                  "rankDisplayValue": "Tied-319th"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "1038",
-                  "rankDisplayValue": "216th"
+                  "rankDisplayValue": "252nd"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
                   "displayValue": "426",
-                  "rankDisplayValue": "Tied-28th"
+                  "rankDisplayValue": "36th"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "124",
-                  "rankDisplayValue": "Tied-111th"
+                  "rankDisplayValue": "Tied-131st"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
                   "displayValue": "74.1",
-                  "rankDisplayValue": "262nd"
+                  "rankDisplayValue": "263rd"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
                   "displayValue": "15.9",
-                  "rankDisplayValue": "Tied-136th"
+                  "rankDisplayValue": "Tied-141st"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
                   "displayValue": "29.1",
-                  "rankDisplayValue": "465th"
+                  "rankDisplayValue": "468th"
                 }
               ],
               "records": [
@@ -346034,31 +346034,31 @@
                   "name": "rebounds",
                   "abbreviation": "REB",
                   "displayValue": "539",
-                  "rankDisplayValue": "Tied-238th"
+                  "rankDisplayValue": "Tied-286th"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
                   "displayValue": "38.5",
-                  "rankDisplayValue": "Tied-112th"
+                  "rankDisplayValue": "Tied-115th"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
                   "displayValue": "258",
-                  "rankDisplayValue": "Tied-26th"
+                  "rankDisplayValue": "Tied-41st"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "869",
-                  "rankDisplayValue": "Tied-89th"
+                  "rankDisplayValue": "Tied-124th"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "413",
-                  "rankDisplayValue": "Tied-60th"
+                  "rankDisplayValue": "Tied-82nd"
                 },
                 {
                   "name": "fieldGoalPct",
@@ -346070,55 +346070,55 @@
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
                   "displayValue": "79.0",
-                  "rankDisplayValue": "53rd"
+                  "rankDisplayValue": "54th"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
                   "displayValue": "328",
-                  "rankDisplayValue": "Tied-82nd"
+                  "rankDisplayValue": "Tied-94th"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
                   "displayValue": "259",
-                  "rankDisplayValue": "44th"
+                  "rankDisplayValue": "52nd"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "1201",
-                  "rankDisplayValue": "47th"
+                  "rankDisplayValue": "62nd"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
                   "displayValue": "352",
-                  "rankDisplayValue": "Tied-142nd"
+                  "rankDisplayValue": "Tied-162nd"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "116",
-                  "rankDisplayValue": "Tied-168th"
+                  "rankDisplayValue": "Tied-193rd"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
                   "displayValue": "85.8",
-                  "rankDisplayValue": "46th"
+                  "rankDisplayValue": "47th"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
                   "displayValue": "18.4",
-                  "rankDisplayValue": "Tied-28th"
+                  "rankDisplayValue": "Tied-30th"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
                   "displayValue": "33.0",
-                  "rankDisplayValue": "Tied-296th"
+                  "rankDisplayValue": "Tied-300th"
                 }
               ],
               "records": [
@@ -346307,8 +346307,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $49",
-              "numberAvailable": 458,
+              "summary": "Tickets as low as $36",
+              "numberAvailable": 501,
               "links": [
                 {
                   "href": "https://www.vividseats.com/providence-college-friars-mens-basketball-tickets-amica-mutual-pavilion-12-30-2026--sports-ncaa-basketball/production/7555596?wsUser=717"
@@ -346821,91 +346821,91 @@
                   "name": "rebounds",
                   "abbreviation": "REB",
                   "displayValue": "555",
-                  "rankDisplayValue": "Tied-157th"
+                  "rankDisplayValue": "Tied-207th"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
                   "displayValue": "39.6",
-                  "rankDisplayValue": "77th"
+                  "rankDisplayValue": "81st"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
                   "displayValue": "258",
-                  "rankDisplayValue": "Tied-26th"
+                  "rankDisplayValue": "Tied-41st"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "887",
-                  "rankDisplayValue": "68th"
+                  "rankDisplayValue": "97th"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "395",
-                  "rankDisplayValue": "Tied-117th"
+                  "rankDisplayValue": "Tied-148th"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
                   "displayValue": "44.5",
-                  "rankDisplayValue": "236th"
+                  "rankDisplayValue": "235th"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
                   "displayValue": "72.8",
-                  "rankDisplayValue": "213th"
+                  "rankDisplayValue": "216th"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
                   "displayValue": "261",
-                  "rankDisplayValue": "Tied-249th"
+                  "rankDisplayValue": "Tied-268th"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
                   "displayValue": "190",
-                  "rankDisplayValue": "Tied-227th"
+                  "rankDisplayValue": "Tied-247th"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "1141",
-                  "rankDisplayValue": "Tied-99th"
+                  "rankDisplayValue": "Tied-125th"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
                   "displayValue": "468",
-                  "rankDisplayValue": "12th"
+                  "rankDisplayValue": "16th"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "161",
-                  "rankDisplayValue": "Tied-13th"
+                  "rankDisplayValue": "Tied-18th"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
                   "displayValue": "81.5",
-                  "rankDisplayValue": "Tied-121st"
+                  "rankDisplayValue": "Tied-119th"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
                   "displayValue": "18.4",
-                  "rankDisplayValue": "Tied-28th"
+                  "rankDisplayValue": "Tied-30th"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
                   "displayValue": "34.4",
-                  "rankDisplayValue": "Tied-211th"
+                  "rankDisplayValue": "Tied-214th"
                 }
               ],
               "records": [
@@ -347172,37 +347172,37 @@
                   "name": "rebounds",
                   "abbreviation": "REB",
                   "displayValue": "454",
-                  "rankDisplayValue": "Tied-479th"
+                  "rankDisplayValue": "Tied-513th"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
                   "displayValue": "34.9",
-                  "rankDisplayValue": "311th"
+                  "rankDisplayValue": "Tied-319th"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
                   "displayValue": "220",
-                  "rankDisplayValue": "Tied-125th"
+                  "rankDisplayValue": "Tied-147th"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "778",
-                  "rankDisplayValue": "Tied-264th"
+                  "rankDisplayValue": "Tied-302nd"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "357",
-                  "rankDisplayValue": "Tied-234th"
+                  "rankDisplayValue": "Tied-262nd"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
                   "displayValue": "45.9",
-                  "rankDisplayValue": "174th"
+                  "rankDisplayValue": "175th"
                 },
                 {
                   "name": "freeThrowPct",
@@ -347214,49 +347214,49 @@
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
                   "displayValue": "290",
-                  "rankDisplayValue": "Tied-167th"
+                  "rankDisplayValue": "Tied-183rd"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
                   "displayValue": "232",
-                  "rankDisplayValue": "Tied-87th"
+                  "rankDisplayValue": "Tied-96th"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "1064",
-                  "rankDisplayValue": "Tied-186th"
+                  "rankDisplayValue": "Tied-223rd"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
                   "displayValue": "353",
-                  "rankDisplayValue": "Tied-137th"
+                  "rankDisplayValue": "Tied-159th"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "118",
-                  "rankDisplayValue": "Tied-154th"
+                  "rankDisplayValue": "Tied-178th"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
                   "displayValue": "81.8",
-                  "rankDisplayValue": "Tied-109th"
+                  "rankDisplayValue": "108th"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
                   "displayValue": "16.9",
-                  "rankDisplayValue": "Tied-92nd"
+                  "rankDisplayValue": "Tied-94th"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
                   "displayValue": "33.4",
-                  "rankDisplayValue": "Tied-263rd"
+                  "rankDisplayValue": "265th"
                 }
               ],
               "records": [
@@ -347446,7 +347446,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $23",
-              "numberAvailable": 2317,
+              "numberAvailable": 2299,
               "links": [
                 {
                   "href": "https://www.vividseats.com/butler-bulldogs-mens-basketball-tickets-hinkle-fieldhouse-12-31-2026--sports-ncaa-basketball/production/7555434?wsUser=717"
@@ -368673,7 +368673,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "2114",
             "fullName": "Reed Arena",
@@ -400186,7 +400186,7 @@
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "24"
+                  "displayValue": "27"
                 },
                 {
                   "name": "fieldGoalsAttempted",
@@ -400241,7 +400241,7 @@
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "24.0"
+                  "displayValue": "27.0"
                 },
                 {
                   "name": "threePointFieldGoalPct",
@@ -400297,8 +400297,8 @@
                   "abbreviation": "Reb",
                   "leaders": [
                     {
-                      "displayValue": "11",
-                      "value": 11.0,
+                      "displayValue": "10",
+                      "value": 10.0,
                       "athlete": {
                         "id": "5399797",
                         "fullName": "Bassala Bagayoko",
@@ -400337,8 +400337,8 @@
                   "abbreviation": "Ast",
                   "leaders": [
                     {
-                      "displayValue": "8",
-                      "value": 8.0,
+                      "displayValue": "9",
+                      "value": 9.0,
                       "athlete": {
                         "id": "4937074",
                         "fullName": "Darrion Williams",
@@ -400612,7 +400612,7 @@
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "15"
+                  "displayValue": "14"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
@@ -400632,7 +400632,7 @@
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "33.3"
+                  "displayValue": "35.7"
                 }
               ],
               "leaders": [
@@ -403359,7 +403359,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "1987",
             "fullName": "Breslin Center",
@@ -465886,7 +465886,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "2084",
             "fullName": "Memorial Gymnasium (TN)",
@@ -466071,7 +466071,7 @@
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "24"
+                  "displayValue": "25"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
@@ -466091,7 +466091,7 @@
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "41.7"
+                  "displayValue": "40.0"
                 }
               ],
               "leaders": [
@@ -480085,85 +480085,85 @@
                   "name": "rebounds",
                   "abbreviation": "REB",
                   "displayValue": "495",
-                  "rankDisplayValue": "Tied-419th"
+                  "rankDisplayValue": "Tied-476th"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
                   "displayValue": "35.4",
-                  "rankDisplayValue": "Tied-276th"
+                  "rankDisplayValue": "Tied-283rd"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
                   "displayValue": "248",
-                  "rankDisplayValue": "Tied-41st"
+                  "rankDisplayValue": "57th"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "795",
-                  "rankDisplayValue": "Tied-233rd"
+                  "rankDisplayValue": "Tied-280th"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "375",
-                  "rankDisplayValue": "Tied-171st"
+                  "rankDisplayValue": "Tied-207th"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
                   "displayValue": "47.2",
-                  "rankDisplayValue": "109th"
+                  "rankDisplayValue": "110th"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
                   "displayValue": "76.1",
-                  "rankDisplayValue": "110th"
+                  "rankDisplayValue": "112th"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
                   "displayValue": "218",
-                  "rankDisplayValue": "Tied-336th"
+                  "rankDisplayValue": "Tied-342nd"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
                   "displayValue": "166",
-                  "rankDisplayValue": "Tied-306th"
+                  "rankDisplayValue": "Tied-310th"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "1066",
-                  "rankDisplayValue": "Tied-182nd"
+                  "rankDisplayValue": "Tied-218th"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
                   "displayValue": "405",
-                  "rankDisplayValue": "50th"
+                  "rankDisplayValue": "Tied-59th"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "150",
-                  "rankDisplayValue": "Tied-30th"
+                  "rankDisplayValue": "Tied-34th"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
                   "displayValue": "76.1",
-                  "rankDisplayValue": "214th"
+                  "rankDisplayValue": "215th"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
                   "displayValue": "17.7",
-                  "rankDisplayValue": "Tied-47th"
+                  "rankDisplayValue": "48th"
                 },
                 {
                   "name": "threePointFieldGoalPct",
@@ -480436,85 +480436,85 @@
                   "name": "rebounds",
                   "abbreviation": "REB",
                   "displayValue": "538",
-                  "rankDisplayValue": "Tied-84th"
+                  "rankDisplayValue": "Tied-290th"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
                   "displayValue": "38.4",
-                  "rankDisplayValue": "Tied-118th"
+                  "rankDisplayValue": "Tied-120th"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
                   "displayValue": "241",
-                  "rankDisplayValue": "Tied-59th"
+                  "rankDisplayValue": "Tied-75th"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "810",
-                  "rankDisplayValue": "Tied-200th"
+                  "rankDisplayValue": "Tied-244th"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "379",
-                  "rankDisplayValue": "Tied-159th"
+                  "rankDisplayValue": "Tied-196th"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
                   "displayValue": "46.8",
-                  "rankDisplayValue": "122nd"
+                  "rankDisplayValue": "124th"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
                   "displayValue": "75.6",
-                  "rankDisplayValue": "117th"
+                  "rankDisplayValue": "122nd"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
                   "displayValue": "410",
-                  "rankDisplayValue": "Tied-4th"
+                  "rankDisplayValue": "8th"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
                   "displayValue": "310",
-                  "rankDisplayValue": "3rd"
+                  "rankDisplayValue": "Tied-6th"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "1182",
-                  "rankDisplayValue": "Tied-58th"
+                  "rankDisplayValue": "Tied-76th"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
                   "displayValue": "304",
-                  "rankDisplayValue": "Tied-257th"
+                  "rankDisplayValue": "Tied-277th"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "114",
-                  "rankDisplayValue": "Tied-184th"
+                  "rankDisplayValue": "Tied-207th"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
                   "displayValue": "84.4",
-                  "rankDisplayValue": "56th"
+                  "rankDisplayValue": "Tied-59th"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
                   "displayValue": "17.2",
-                  "rankDisplayValue": "Tied-66th"
+                  "rankDisplayValue": "Tied-67th"
                 },
                 {
                   "name": "threePointFieldGoalPct",
@@ -480709,8 +480709,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $62",
-              "numberAvailable": 435,
+              "summary": "Tickets as low as $54",
+              "numberAvailable": 446,
               "links": [
                 {
                   "href": "https://www.vividseats.com/purdue-boilermakers-mens-basketball-tickets-mackey-arena-10-7-2026--sports-ncaa-basketball/production/7026424?wsUser=717"
@@ -532018,31 +532018,31 @@
                   "name": "rebounds",
                   "abbreviation": "REB",
                   "displayValue": "490",
-                  "rankDisplayValue": "Tied-455th"
+                  "rankDisplayValue": "Tied-497th"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
                   "displayValue": "37.7",
-                  "rankDisplayValue": "Tied-154th"
+                  "rankDisplayValue": "Tied-156th"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
                   "displayValue": "262",
-                  "rankDisplayValue": "Tied-20th"
+                  "rankDisplayValue": "Tied-31st"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "786",
-                  "rankDisplayValue": "Tied-251st"
+                  "rankDisplayValue": "294th"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "403",
-                  "rankDisplayValue": "Tied-85th"
+                  "rankDisplayValue": "Tied-111th"
                 },
                 {
                   "name": "fieldGoalPct",
@@ -532054,55 +532054,55 @@
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
                   "displayValue": "72.5",
-                  "rankDisplayValue": "229th"
+                  "rankDisplayValue": "232nd"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
                   "displayValue": "276",
-                  "rankDisplayValue": "Tied-208th"
+                  "rankDisplayValue": "Tied-228th"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
                   "displayValue": "200",
-                  "rankDisplayValue": "Tied-187th"
+                  "rankDisplayValue": "Tied-200th"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "1157",
-                  "rankDisplayValue": "Tied-76th"
+                  "rankDisplayValue": "Tied-102nd"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
                   "displayValue": "379",
-                  "rankDisplayValue": "Tied-80th"
+                  "rankDisplayValue": "Tied-100th"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "151",
-                  "rankDisplayValue": "Tied-28th"
+                  "rankDisplayValue": "33rd"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
                   "displayValue": "89.0",
-                  "rankDisplayValue": "Tied-17th"
+                  "rankDisplayValue": "Tied-18th"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
                   "displayValue": "20.2",
-                  "rankDisplayValue": "8th"
+                  "rankDisplayValue": "9th"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
                   "displayValue": "39.8",
-                  "rankDisplayValue": "35th"
+                  "rankDisplayValue": "34th"
                 }
               ],
               "records": [
@@ -532369,91 +532369,91 @@
                   "name": "rebounds",
                   "abbreviation": "REB",
                   "displayValue": "530",
-                  "rankDisplayValue": "Tied-290th"
+                  "rankDisplayValue": "Tied-341st"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
                   "displayValue": "37.9",
-                  "rankDisplayValue": "Tied-140th"
+                  "rankDisplayValue": "Tied-144th"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
                   "displayValue": "184",
-                  "rankDisplayValue": "Tied-262nd"
+                  "rankDisplayValue": "Tied-279th"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
                   "displayValue": "802",
-                  "rankDisplayValue": "Tied-218th"
+                  "rankDisplayValue": "Tied-260th"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
                   "displayValue": "328",
-                  "rankDisplayValue": "Tied-307th"
+                  "rankDisplayValue": "329th"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
                   "displayValue": "40.9",
-                  "rankDisplayValue": "372nd"
+                  "rankDisplayValue": "378th"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
                   "displayValue": "69.7",
-                  "rankDisplayValue": "356th"
+                  "rankDisplayValue": "365th"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
                   "displayValue": "211",
-                  "rankDisplayValue": "Tied-343rd"
+                  "rankDisplayValue": "Tied-348th"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
                   "displayValue": "147",
-                  "rankDisplayValue": "Tied-340th"
+                  "rankDisplayValue": "Tied-345th"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
                   "displayValue": "899",
-                  "rankDisplayValue": "331st"
+                  "rankDisplayValue": "Tied-341st"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
                   "displayValue": "329",
-                  "rankDisplayValue": "Tied-195th"
+                  "rankDisplayValue": "Tied-214th"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
                   "displayValue": "96",
-                  "rankDisplayValue": "Tied-281st"
+                  "rankDisplayValue": "Tied-290th"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
                   "displayValue": "64.2",
-                  "rankDisplayValue": "426th"
+                  "rankDisplayValue": "Tied-429th"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
                   "displayValue": "13.1",
-                  "rankDisplayValue": "Tied-330th"
+                  "rankDisplayValue": "Tied-334th"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
                   "displayValue": "29.2",
-                  "rankDisplayValue": "460th"
+                  "rankDisplayValue": "464th"
                 }
               ],
               "records": [
@@ -532636,8 +532636,8 @@
           },
           "tickets": [
             {
-              "summary": "Tickets as low as $26",
-              "numberAvailable": 827,
+              "summary": "Tickets as low as $30",
+              "numberAvailable": 608,
               "links": [
                 {
                   "href": "https://www.vividseats.com/nebraska-cornhuskers-mens-basketball-tickets-pinnacle-bank-arena-12-30-2026--sports-ncaa-basketball/production/7359042?wsUser=717"
@@ -532689,9 +532689,9 @@
                 ],
                 "displayName": "DraftKings"
               },
-              "details": "NEB -38.5",
+              "details": "NEB -37.5",
               "overUnder": 141.5,
-              "spread": -38.5,
+              "spread": -37.5,
               "awayTeamOdds": {
                 "favorite": false,
                 "underdog": true,
@@ -532731,31 +532731,7 @@
                 },
                 "away": {
                   "close": {
-                    "odds": "+10000",
-                    "link": {
-                      "language": "en-US",
-                      "rel": [
-                        "away",
-                        "desktop",
-                        "bets",
-                        "draftkings"
-                      ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35269552%3Foutcomes%3D0ML87855037_3",
-                      "text": "Away Bet",
-                      "shortText": "Away Bet",
-                      "isExternal": true,
-                      "isPremium": false,
-                      "tracking": {
-                        "campaign": "betting-integrations",
-                        "tags": {
-                          "league": "mens-college-basketball",
-                          "sport": "basketball",
-                          "gameId": 401926066,
-                          "betSide": "away",
-                          "betType": "straight"
-                        }
-                      }
-                    }
+                    "odds": "OFF"
                   },
                   "open": {
                     "odds": "+10000"
@@ -532767,8 +532743,8 @@
                 "shortDisplayName": "Spread",
                 "home": {
                   "close": {
-                    "line": "-38.5",
-                    "odds": "-106",
+                    "line": "-37.5",
+                    "odds": "-113",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -532776,7 +532752,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35269552%3Foutcomes%3D0HC87855037N3850_1",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35269552%3Foutcomes%3D0HC87855037N3750_1",
                       "text": "Home Point Spread",
                       "shortText": "Home Point Spread",
                       "isExternal": true,
@@ -532789,7 +532765,7 @@
                           "gameId": 401926066,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:NEB-38.5"
+                          "betDetails": "Spread:NEB-37.5"
                         }
                       }
                     }
@@ -532801,8 +532777,8 @@
                 },
                 "away": {
                   "close": {
-                    "line": "+38.5",
-                    "odds": "-114",
+                    "line": "+37.5",
+                    "odds": "-107",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -532810,7 +532786,7 @@
                         "desktop",
                         "bets"
                       ],
-                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35269552%3Foutcomes%3D0HC87855037P3850_3",
+                      "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F35269552%3Foutcomes%3D0HC87855037P3750_3",
                       "text": "Away Point Spread",
                       "shortText": "Away Point Spread",
                       "isExternal": true,
@@ -532823,7 +532799,7 @@
                           "gameId": 401926066,
                           "betSide": "none",
                           "betType": "straight",
-                          "betDetails": "Spread:NHVN+38.5"
+                          "betDetails": "Spread:NHVN+37.5"
                         }
                       }
                     }
@@ -532840,7 +532816,7 @@
                 "over": {
                   "close": {
                     "line": "o141.5",
-                    "odds": "-107",
+                    "odds": "-106",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -532874,7 +532850,7 @@
                 "under": {
                   "close": {
                     "line": "u141.5",
-                    "odds": "-113",
+                    "odds": "-114",
                     "link": {
                       "language": "en-US",
                       "rel": [
@@ -535864,7 +535840,7 @@
           "id": "401926140",
           "uid": "s:40~l:41~e:401926140~c:401926140",
           "date": "2026-12-30T03:00Z",
-          "attendance": 0,
+          "attendance": 8315,
           "type": {
             "id": "1",
             "abbreviation": "STD"
@@ -535873,7 +535849,7 @@
           "neutralSite": false,
           "conferenceCompetition": false,
           "playByPlayAvailable": true,
-          "recent": true,
+          "recent": false,
           "venue": {
             "id": "479",
             "fullName": "Pauley Pavilion",
@@ -535890,6 +535866,7 @@
               "type": "team",
               "order": 0,
               "homeAway": "home",
+              "winner": true,
               "team": {
                 "id": "26",
                 "uid": "s:40~l:41~t:26",
@@ -535990,7 +535967,7 @@
                 "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/26.png",
                 "conferenceId": "7"
               },
-              "score": "57",
+              "score": "85",
               "linescores": [
                 {
                   "value": 41.0,
@@ -535998,8 +535975,8 @@
                   "period": 1
                 },
                 {
-                  "value": 16.0,
-                  "displayValue": "16",
+                  "value": 44.0,
+                  "displayValue": "44",
                   "period": 2
                 }
               ],
@@ -536007,77 +535984,77 @@
                 {
                   "name": "rebounds",
                   "abbreviation": "REB",
-                  "displayValue": "24"
+                  "displayValue": "38"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
-                  "displayValue": "24.0"
+                  "displayValue": "38.0"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "9"
+                  "displayValue": "14"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
-                  "displayValue": "49"
+                  "displayValue": "66"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
-                  "displayValue": "20"
+                  "displayValue": "27"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
-                  "displayValue": "40.8"
+                  "displayValue": "40.9"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
-                  "displayValue": "83.3"
+                  "displayValue": "67.7"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
-                  "displayValue": "12"
+                  "displayValue": "31"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
-                  "displayValue": "10"
+                  "displayValue": "21"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
-                  "displayValue": "57"
+                  "displayValue": "85"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "22"
+                  "displayValue": "29"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
-                  "displayValue": "7"
+                  "displayValue": "10"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
-                  "displayValue": "57.0"
+                  "displayValue": "85.0"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "9.0"
+                  "displayValue": "14.0"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "31.8"
+                  "displayValue": "34.5"
                 }
               ],
               "leaders": [
@@ -536088,8 +536065,8 @@
                   "abbreviation": "Pts",
                   "leaders": [
                     {
-                      "displayValue": "14",
-                      "value": 14.0,
+                      "displayValue": "20",
+                      "value": 20.0,
                       "athlete": {
                         "id": "5060706",
                         "fullName": "Trent Perry",
@@ -536128,8 +536105,8 @@
                   "abbreviation": "Reb",
                   "leaders": [
                     {
-                      "displayValue": "6",
-                      "value": 6.0,
+                      "displayValue": "10",
+                      "value": 10.0,
                       "athlete": {
                         "id": "4610012",
                         "fullName": "Eric Dailey Jr.",
@@ -536168,8 +536145,8 @@
                   "abbreviation": "Ast",
                   "leaders": [
                     {
-                      "displayValue": "4",
-                      "value": 4.0,
+                      "displayValue": "8",
+                      "value": 8.0,
                       "athlete": {
                         "id": "5060706",
                         "fullName": "Trent Perry",
@@ -536208,13 +536185,13 @@
                   "abbreviation": "RAT",
                   "leaders": [
                     {
-                      "displayValue": "13 PTS, 6 REB",
-                      "value": 25.299999237060547,
+                      "displayValue": "20 PTS, 8 AST",
+                      "value": 32.650001525878906,
                       "athlete": {
-                        "id": "4610012",
-                        "fullName": "Eric Dailey Jr.",
-                        "displayName": "Eric Dailey Jr.",
-                        "shortName": "E. Dailey Jr.",
+                        "id": "5060706",
+                        "fullName": "Trent Perry",
+                        "displayName": "Trent Perry",
+                        "shortName": "T. Perry",
                         "links": [
                           {
                             "rel": [
@@ -536222,13 +536199,13 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/4610012/eric-dailey-jr"
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5060706/trent-perry"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/4610012.png",
-                        "jersey": "3",
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5060706.png",
+                        "jersey": "0",
                         "position": {
-                          "abbreviation": "F"
+                          "abbreviation": "G"
                         },
                         "team": {
                           "id": "26"
@@ -536248,25 +536225,22 @@
               "records": [
                 {
                   "name": "overall",
-                  "abbreviation": "Season",
+                  "abbreviation": "Game",
                   "type": "total",
-                  "summary": "12-1"
+                  "summary": "13-1"
                 },
                 {
                   "name": "Home",
-                  "abbreviation": "Home",
                   "type": "home",
-                  "summary": "8-0"
+                  "summary": "9-0"
                 },
                 {
                   "name": "Road",
-                  "abbreviation": "AWAY",
                   "type": "road",
                   "summary": "1-0"
                 },
                 {
                   "name": "vs. Conf.",
-                  "abbreviation": "VS CONF",
                   "type": "vsconf",
                   "summary": "2-0"
                 }
@@ -536278,6 +536252,7 @@
               "type": "team",
               "order": 1,
               "homeAway": "away",
+              "winner": false,
               "team": {
                 "id": "21",
                 "uid": "s:40~l:41~t:21",
@@ -536378,7 +536353,7 @@
                 "logoDark": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/21.png",
                 "conferenceId": "21"
               },
-              "score": "56",
+              "score": "84",
               "linescores": [
                 {
                   "value": 39.0,
@@ -536386,8 +536361,8 @@
                   "period": 1
                 },
                 {
-                  "value": 17.0,
-                  "displayValue": "17",
+                  "value": 45.0,
+                  "displayValue": "45",
                   "period": 2
                 }
               ],
@@ -536395,77 +536370,77 @@
                 {
                   "name": "rebounds",
                   "abbreviation": "REB",
-                  "displayValue": "23"
+                  "displayValue": "37"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
-                  "displayValue": "23.0"
+                  "displayValue": "37.0"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "9"
+                  "displayValue": "11"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
-                  "displayValue": "40"
+                  "displayValue": "61"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
-                  "displayValue": "19"
+                  "displayValue": "26"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
-                  "displayValue": "47.5"
+                  "displayValue": "42.6"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
-                  "displayValue": "100.0"
+                  "displayValue": "91.7"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
-                  "displayValue": "11"
+                  "displayValue": "24"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
-                  "displayValue": "11"
+                  "displayValue": "22"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
-                  "displayValue": "56"
+                  "displayValue": "84"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "16"
+                  "displayValue": "28"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
-                  "displayValue": "7"
+                  "displayValue": "10"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
-                  "displayValue": "56.0"
+                  "displayValue": "84.0"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "9.0"
+                  "displayValue": "11.0"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "43.8"
+                  "displayValue": "35.7"
                 }
               ],
               "leaders": [
@@ -536479,10 +536454,10 @@
                       "displayValue": "20",
                       "value": 20.0,
                       "athlete": {
-                        "id": "5314460",
-                        "fullName": "Chance Gladden",
-                        "displayName": "Chance Gladden",
-                        "shortName": "C. Gladden",
+                        "id": "5176251",
+                        "fullName": "Latrell Davis",
+                        "displayName": "Latrell Davis",
+                        "shortName": "L. Davis",
                         "links": [
                           {
                             "rel": [
@@ -536490,11 +536465,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5314460/chance-gladden"
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5176251/latrell-davis"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5314460.png",
-                        "jersey": "2",
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176251.png",
+                        "jersey": "5",
                         "position": {
                           "abbreviation": "G"
                         },
@@ -536516,8 +536491,8 @@
                   "abbreviation": "Reb",
                   "leaders": [
                     {
-                      "displayValue": "6",
-                      "value": 6.0,
+                      "displayValue": "8",
+                      "value": 8.0,
                       "athlete": {
                         "id": "5313925",
                         "fullName": "Tae Simmons",
@@ -536559,10 +536534,10 @@
                       "displayValue": "4",
                       "value": 4.0,
                       "athlete": {
-                        "id": "5314460",
-                        "fullName": "Chance Gladden",
-                        "displayName": "Chance Gladden",
-                        "shortName": "C. Gladden",
+                        "id": "5176251",
+                        "fullName": "Latrell Davis",
+                        "displayName": "Latrell Davis",
+                        "shortName": "L. Davis",
                         "links": [
                           {
                             "rel": [
@@ -536570,11 +536545,11 @@
                               "desktop",
                               "athlete"
                             ],
-                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5314460/chance-gladden"
+                            "href": "https://www.espn.com/mens-college-basketball/player/_/id/5176251/latrell-davis"
                           }
                         ],
-                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5314460.png",
-                        "jersey": "2",
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176251.png",
+                        "jersey": "5",
                         "position": {
                           "abbreviation": "G"
                         },
@@ -536597,7 +536572,7 @@
                   "leaders": [
                     {
                       "displayValue": "20 PTS",
-                      "value": 35.25,
+                      "value": 33.650001525878906,
                       "athlete": {
                         "id": "5314460",
                         "fullName": "Chance Gladden",
@@ -536636,25 +536611,22 @@
               "records": [
                 {
                   "name": "overall",
-                  "abbreviation": "Season",
+                  "abbreviation": "Game",
                   "type": "total",
-                  "summary": "10-2"
+                  "summary": "10-3"
                 },
                 {
                   "name": "Home",
-                  "abbreviation": "Home",
                   "type": "home",
                   "summary": "6-0"
                 },
                 {
                   "name": "Road",
-                  "abbreviation": "AWAY",
                   "type": "road",
-                  "summary": "0-0"
+                  "summary": "0-1"
                 },
                 {
                   "name": "vs. Conf.",
-                  "abbreviation": "VS CONF",
                   "type": "vsconf",
                   "summary": "0-0"
                 }
@@ -536662,61 +536634,18 @@
             }
           ],
           "notes": [],
-          "situation": {
-            "lastPlay": {
-              "id": "401926140123599350",
-              "type": {
-                "id": "586",
-                "text": "Offensive Rebound"
-              },
-              "text": "Nikola Kusturica Offensive Rebound.",
-              "scoreValue": 0,
-              "team": {
-                "id": "26"
-              },
-              "probability": {
-                "tiePercentage": 0.0,
-                "homeWinPercentage": 0.795,
-                "awayWinPercentage": 0.20499999999999996
-              },
-              "athletesInvolved": [
-                {
-                  "id": "5369499",
-                  "fullName": "Nikola Kusturica",
-                  "displayName": "Nikola Kusturica",
-                  "shortName": "N. Kusturica",
-                  "links": [
-                    {
-                      "rel": [
-                        "playercard",
-                        "desktop",
-                        "athlete"
-                      ],
-                      "href": "https://www.espn.com/mens-college-basketball/player/_/id/5369499/nikola-kusturica"
-                    }
-                  ],
-                  "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5369499.png",
-                  "jersey": "17",
-                  "position": "F",
-                  "team": {
-                    "id": "26"
-                  }
-                }
-              ]
-            }
-          },
           "status": {
-            "clock": 883.0,
-            "displayClock": "14:43",
+            "clock": 0.0,
+            "displayClock": "0:00",
             "period": 2,
             "type": {
-              "id": "2",
-              "name": "STATUS_IN_PROGRESS",
-              "state": "in",
-              "completed": false,
-              "description": "In Progress",
-              "detail": "14:43 - 2nd Half",
-              "shortDetail": "14:43 - 2nd"
+              "id": "3",
+              "name": "STATUS_FINAL",
+              "state": "post",
+              "completed": true,
+              "description": "Final",
+              "detail": "Final",
+              "shortDetail": "Final"
             }
           },
           "broadcasts": [
@@ -536751,18 +536680,25 @@
               "region": "us"
             }
           ],
-          "highlights": []
+          "highlights": [],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Trent Perry scored 20 points, including the go-ahead free throw with 2.7 seconds left, and No. 10 UCLA edged scrappy San Diego State 85-84 on Tuesday night in the 3,000th game in Bruins history.",
+              "shortLinkText": "Trent Perry’s late free throw lifts No. 10 UCLA over San Diego State 85-84"
+            }
+          ]
         }
       ],
       "links": [
         {
           "language": "en-US",
           "rel": [
-            "live",
+            "summary",
             "desktop",
             "event"
           ],
-          "href": "https://www.espn.com/mens-college-basketball/game?gameId=401926140",
+          "href": "https://www.espn.com/mens-college-basketball/game/_/gameId/401926140/san-diego-st-ucla",
           "text": "Gamecast",
           "shortText": "Gamecast",
           "isExternal": false,
@@ -536793,20 +536729,33 @@
           "shortText": "Play-by-Play",
           "isExternal": false,
           "isPremium": false
+        },
+        {
+          "language": "en-US",
+          "rel": [
+            "recap",
+            "desktop",
+            "event"
+          ],
+          "href": "https://www.espn.com/mens-college-basketball/recap?gameId=401926140",
+          "text": "Recap",
+          "shortText": "Recap",
+          "isExternal": false,
+          "isPremium": false
         }
       ],
       "status": {
-        "clock": 883.0,
-        "displayClock": "14:43",
+        "clock": 0.0,
+        "displayClock": "0:00",
         "period": 2,
         "type": {
-          "id": "2",
-          "name": "STATUS_IN_PROGRESS",
-          "state": "in",
-          "completed": false,
-          "description": "In Progress",
-          "detail": "14:43 - 2nd Half",
-          "shortDetail": "14:43 - 2nd"
+          "id": "3",
+          "name": "STATUS_FINAL",
+          "state": "post",
+          "completed": true,
+          "description": "Final",
+          "detail": "Final",
+          "shortDetail": "Final"
         }
       }
     },
@@ -573301,92 +573250,92 @@
                 {
                   "name": "rebounds",
                   "abbreviation": "REB",
-                  "displayValue": "521",
-                  "rankDisplayValue": "Tied-309th"
+                  "displayValue": "565",
+                  "rankDisplayValue": "Tied-238th"
                 },
                 {
                   "name": "avgRebounds",
                   "abbreviation": "REB",
-                  "displayValue": "40.1",
-                  "rankDisplayValue": "Tied-62nd"
+                  "displayValue": "40.4",
+                  "rankDisplayValue": "Tied-54th"
                 },
                 {
                   "name": "assists",
                   "abbreviation": "AST",
-                  "displayValue": "276",
-                  "rankDisplayValue": "13th"
+                  "displayValue": "295",
+                  "rankDisplayValue": "Tied-6th"
                 },
                 {
                   "name": "fieldGoalsAttempted",
                   "abbreviation": "FGA",
-                  "displayValue": "861",
-                  "rankDisplayValue": "Tied-111th"
+                  "displayValue": "926",
+                  "rankDisplayValue": "Tied-53rd"
                 },
                 {
                   "name": "fieldGoalsMade",
                   "abbreviation": "FGM",
-                  "displayValue": "471",
-                  "rankDisplayValue": "9th"
+                  "displayValue": "502",
+                  "rankDisplayValue": "4th"
                 },
                 {
                   "name": "fieldGoalPct",
                   "abbreviation": "FG%",
-                  "displayValue": "54.7",
+                  "displayValue": "54.2",
                   "rankDisplayValue": "3rd"
                 },
                 {
                   "name": "freeThrowPct",
                   "abbreviation": "FT%",
-                  "displayValue": "68.9",
-                  "rankDisplayValue": "Tied-389th"
+                  "displayValue": "68.6",
+                  "rankDisplayValue": "404th"
                 },
                 {
                   "name": "freeThrowsAttempted",
                   "abbreviation": "FTA",
-                  "displayValue": "225",
-                  "rankDisplayValue": "Tied-324th"
+                  "displayValue": "242",
+                  "rankDisplayValue": "311th"
                 },
                 {
                   "name": "freeThrowsMade",
                   "abbreviation": "FTM",
-                  "displayValue": "155",
-                  "rankDisplayValue": "Tied-323rd"
+                  "displayValue": "166",
+                  "rankDisplayValue": "Tied-310th"
                 },
                 {
                   "name": "points",
                   "abbreviation": "PTS",
-                  "displayValue": "1230",
-                  "rankDisplayValue": "34th"
+                  "displayValue": "1311",
+                  "rankDisplayValue": "20th"
                 },
                 {
                   "name": "threePointFieldGoalsAttempted",
                   "abbreviation": "3PA",
-                  "displayValue": "329",
-                  "rankDisplayValue": "Tied-195th"
+                  "displayValue": "350",
+                  "rankDisplayValue": "Tied-166th"
                 },
                 {
                   "name": "threePointFieldGoalsMade",
                   "abbreviation": "3PM",
-                  "displayValue": "133",
-                  "rankDisplayValue": "Tied-72nd"
+                  "displayValue": "141",
+                  "rankDisplayValue": "Tied-56th"
                 },
                 {
                   "name": "avgPoints",
                   "abbreviation": "PTS",
-                  "displayValue": "94.6",
-                  "rankDisplayValue": "3rd"
+                  "displayValue": "93.6",
+                  "rankDisplayValue": "4th"
                 },
                 {
                   "name": "avgAssists",
                   "abbreviation": "AST",
-                  "displayValue": "21.2",
+                  "displayValue": "21.1",
                   "rankDisplayValue": "6th"
                 },
                 {
                   "name": "threePointFieldGoalPct",
                   "abbreviation": "3P%",
-                  "displayValue": "40.4",
-                  "rankDisplayValue": "30th"
+                  "displayValue": "40.3",
+                  "rankDisplayValue": "32nd"
                 }
               ],
               "records": [
@@ -573423,8 +573372,8 @@
                   "abbreviation": "PTS",
                   "leaders": [
                     {
-                      "displayValue": "21.8",
-                      "value": 21.846153259277344,
+                      "displayValue": "21.5",
+                      "value": 21.5,
                       "athlete": {
                         "id": "5107864",
                         "fullName": "Mason Falslev",
@@ -573464,7 +573413,7 @@
                   "leaders": [
                     {
                       "displayValue": "6.9",
-                      "value": 6.92307710647583,
+                      "value": 6.857142925262451,
                       "athlete": {
                         "id": "5107864",
                         "fullName": "Mason Falslev",
@@ -573503,8 +573452,8 @@
                   "abbreviation": "AST",
                   "leaders": [
                     {
-                      "displayValue": "6.2",
-                      "value": 6.230769157409668,
+                      "displayValue": "6.1",
+                      "value": 6.0714287757873535,
                       "athlete": {
                         "id": "5105464",
                         "fullName": "Dallin Hall",
@@ -573559,7 +573508,192 @@
               "curatedRank": {
                 "current": 99
               },
-              "statistics": []
+              "statistics": [
+                {
+                  "name": "rebounds",
+                  "abbreviation": "REB",
+                  "displayValue": "39",
+                  "rankDisplayValue": "Tied-1,047th"
+                },
+                {
+                  "name": "avgRebounds",
+                  "abbreviation": "REB",
+                  "displayValue": "39.0",
+                  "rankDisplayValue": "Tied-95th"
+                },
+                {
+                  "name": "assists",
+                  "abbreviation": "AST",
+                  "displayValue": "14",
+                  "rankDisplayValue": "Tied-495th"
+                },
+                {
+                  "name": "fieldGoalsAttempted",
+                  "abbreviation": "FGA",
+                  "displayValue": "58",
+                  "rankDisplayValue": "Tied-620th"
+                },
+                {
+                  "name": "fieldGoalsMade",
+                  "abbreviation": "FGM",
+                  "displayValue": "24",
+                  "rankDisplayValue": "Tied-526th"
+                },
+                {
+                  "name": "fieldGoalPct",
+                  "abbreviation": "FG%",
+                  "displayValue": "41.4",
+                  "rankDisplayValue": "Tied-365th"
+                },
+                {
+                  "name": "freeThrowPct",
+                  "abbreviation": "FT%",
+                  "displayValue": "64.7",
+                  "rankDisplayValue": "Tied-523rd"
+                },
+                {
+                  "name": "freeThrowsAttempted",
+                  "abbreviation": "FTA",
+                  "displayValue": "17",
+                  "rankDisplayValue": "Tied-558th"
+                },
+                {
+                  "name": "freeThrowsMade",
+                  "abbreviation": "FTM",
+                  "displayValue": "11",
+                  "rankDisplayValue": "Tied-551st"
+                },
+                {
+                  "name": "points",
+                  "abbreviation": "PTS",
+                  "displayValue": "62",
+                  "rankDisplayValue": "Tied-559th"
+                },
+                {
+                  "name": "threePointFieldGoalsAttempted",
+                  "abbreviation": "3PA",
+                  "displayValue": "17",
+                  "rankDisplayValue": "Tied-708th"
+                },
+                {
+                  "name": "threePointFieldGoalsMade",
+                  "abbreviation": "3PM",
+                  "displayValue": "3",
+                  "rankDisplayValue": "Tied-709th"
+                },
+                {
+                  "name": "avgPoints",
+                  "abbreviation": "PTS",
+                  "displayValue": "62.0",
+                  "rankDisplayValue": "Tied-462nd"
+                },
+                {
+                  "name": "avgAssists",
+                  "abbreviation": "AST",
+                  "displayValue": "14.0",
+                  "rankDisplayValue": "Tied-262nd"
+                },
+                {
+                  "name": "threePointFieldGoalPct",
+                  "abbreviation": "3P%",
+                  "displayValue": "17.6",
+                  "rankDisplayValue": "Tied-695th"
+                }
+              ],
+              "leaders": [
+                {
+                  "name": "pointsPerGame",
+                  "displayName": "Points Per Game",
+                  "shortDisplayName": "PPG",
+                  "abbreviation": "PTS",
+                  "leaders": [
+                    {
+                      "displayValue": "14.0",
+                      "value": 14.0,
+                      "athlete": {
+                        "id": "5241379",
+                        "fullName": "Jake Nadauld",
+                        "displayName": "Jake Nadauld",
+                        "shortName": "J. Nadauld",
+                        "links": [],
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5241379.png",
+                        "jersey": "21",
+                        "position": {
+                          "abbreviation": "G"
+                        },
+                        "team": {
+                          "id": "224"
+                        },
+                        "active": true
+                      },
+                      "team": {
+                        "id": "224"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "reboundsPerGame",
+                  "displayName": "Rebounds Per Game",
+                  "shortDisplayName": "RPG",
+                  "abbreviation": "REB",
+                  "leaders": [
+                    {
+                      "displayValue": "6.0",
+                      "value": 6.0,
+                      "athlete": {
+                        "id": "5469707",
+                        "fullName": "AJ Harris",
+                        "displayName": "AJ Harris",
+                        "shortName": "A. Harris",
+                        "links": [],
+                        "jersey": "23",
+                        "position": {
+                          "abbreviation": "F"
+                        },
+                        "team": {
+                          "id": "224"
+                        },
+                        "active": true
+                      },
+                      "team": {
+                        "id": "224"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "name": "assistsPerGame",
+                  "displayName": "Assists Per Game",
+                  "shortDisplayName": "APG",
+                  "abbreviation": "AST",
+                  "leaders": [
+                    {
+                      "displayValue": "4.0",
+                      "value": 4.0,
+                      "athlete": {
+                        "id": "5176419",
+                        "fullName": "Quentin Meza",
+                        "displayName": "Quentin Meza",
+                        "shortName": "Q. Meza",
+                        "links": [],
+                        "headshot": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176419.png",
+                        "jersey": "3",
+                        "position": {
+                          "abbreviation": "G"
+                        },
+                        "team": {
+                          "id": "224"
+                        },
+                        "active": true
+                      },
+                      "team": {
+                        "id": "224"
+                      }
+                    }
+                  ]
+                }
+              ]
             }
           ],
           "notes": [],
@@ -573593,7 +573727,7 @@
           "tickets": [
             {
               "summary": "Tickets as low as $26",
-              "numberAvailable": 128,
+              "numberAvailable": 113,
               "links": [
                 {
                   "href": "https://www.vividseats.com/utah-state-aggies-mens-basketball-tickets-dee-glen-smith-spectrum-12-31-2026--sports-ncaa-basketball/production/7382801?wsUser=717"
